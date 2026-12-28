@@ -393,21 +393,29 @@
       "organisation": "Charles & Keith Group",
       "sector": "Retail",
       "category": "incident",
-      "summary": "Some servers were affected and the data impact is under investigation. A ransomware group has claimed the attack; the company’s statement reportedly does not mention ransomware.",
+      "summary": "A cyberattack affected some of the group’s servers. It is telling stakeholders which data may be affected and says there is no evidence of misuse so far. A ransomware group has claimed the attack; the company’s statement does not mention ransomware.",
       "dates": {
         "incident": null,
         "incident_end": null,
         "detected": null,
         "disclosed": "2026-09-24",
-        "updated": null
+        "updated": "2026-12-28"
       },
       "affected": null,
-      "data_types": [],
+      "data_types": [
+        "Personal data (types not stated)"
+      ],
       "supplier": null,
       "supplier_incident_id": null,
-      "needs_review": true,
-      "review_note": "The company’s own statement blocks automated checks, so this relies on a tracker’s summary of it.",
+      "needs_review": false,
+      "review_note": null,
       "sources": [
+        {
+          "publisher": "Charles & Keith Group statement",
+          "type": "official",
+          "url": "https://www.charleskeithgroup.com/wp-content/uploads/2026/09/CKG-Notice-Statement_ENG.pdf",
+          "checked": "2026-12-28"
+        },
         {
           "publisher": "CyberG7",
           "type": "tracker",
@@ -425,6 +433,10 @@
         {
           "date": "2026-09-24",
           "note": "First made public."
+        },
+        {
+          "date": "2026-12-28",
+          "note": "Moved to confirmed after checking the company’s own statement."
         }
       ],
       "location": {
@@ -1306,13 +1318,13 @@
       "organisation": "Visa Asia-Pacific",
       "sector": "Finance",
       "category": "breach",
-      "summary": "A marketing vendor was attacked and some customer data was accessed. A tracker says it included Asia-Pacific dining-programme bookings.",
+      "summary": "Visa confirmed an incident at a service provider in Asia-Pacific and said its own systems and card numbers were not affected. Hackers then published data said to come from regional dining programmes. Singapore is among the markets listed in it, but that has not been verified.",
       "dates": {
         "incident": null,
         "incident_end": null,
         "detected": null,
-        "disclosed": "2026-11-19",
-        "updated": null
+        "disclosed": "2026-11-18",
+        "updated": "2026-12-28"
       },
       "affected": null,
       "data_types": [
@@ -1321,11 +1333,35 @@
         "Phone numbers",
         "Booking details"
       ],
-      "supplier": "Unnamed marketing vendor",
+      "supplier": "Unnamed Asia-Pacific service provider",
       "supplier_incident_id": null,
       "needs_review": true,
-      "review_note": "Visa confirmed a vendor attack, but the link to Asia-Pacific customers rests on a tracker.",
+      "review_note": "The vendor breach is confirmed, but Visa has not said whether Singapore customers are affected. Reuters could not verify the leaked files.",
       "sources": [
+        {
+          "publisher": "The Register",
+          "type": "news",
+          "url": "https://www.theregister.com/a/5311175",
+          "checked": "2026-12-28"
+        },
+        {
+          "publisher": "BankInfoSecurity",
+          "type": "news",
+          "url": "https://www.bankinfosecurity.com/jpmorgans-elite-cardholders-exposed-in-vendor-hack-a-33456",
+          "checked": "2026-12-28"
+        },
+        {
+          "publisher": "Starts at 60, citing Reuters",
+          "type": "news",
+          "url": "https://startsat60.com/media/news/australia-named-in-suspected-visa-marketing-data-leak",
+          "checked": "2026-12-28"
+        },
+        {
+          "publisher": "Sumsub",
+          "type": "news",
+          "url": "https://sumsub.com/media/news/visa-confirms-cybersecurity-incident-after-ransomware-group-claims/",
+          "checked": "2026-12-28"
+        },
         {
           "publisher": "CyberG7",
           "type": "tracker",
@@ -1341,8 +1377,16 @@
       ],
       "history": [
         {
+          "date": "2026-11-18",
+          "note": "Visa’s confirmation of the incident was reported."
+        },
+        {
           "date": "2026-11-19",
-          "note": "First made public."
+          "note": "Hackers published data said to come from Visa dining programmes."
+        },
+        {
+          "date": "2026-12-28",
+          "note": "Checked again. Kept under review because the Singapore link is unverified."
         }
       ],
       "location": {
