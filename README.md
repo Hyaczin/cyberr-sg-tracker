@@ -4,7 +4,7 @@ Cyber attacks and data breaches in Singapore, mapped and sourced. Independent pr
 
 A static site mapping and listing cyber attacks and data breaches affecting organisations in Singapore, made public since 1 July 2026.
 
-- `public/` is the whole site: `index.html` is the map and timeline, `records.html` is the charts and searchable list. `public/data/incidents.json` is the data and the only file to edit for updates.
+- `public/` is the whole site: `index.html` is the map and timeline, `check.html` is the "Was I affected?" checker, `records.html` is the charts and searchable list. `public/data/incidents.json` is the data and the only file to edit for updates.
 - `scripts/validate.mjs` checks the data.
 
 ## Run it

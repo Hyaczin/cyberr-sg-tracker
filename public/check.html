@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Was I affected? | SG Breach Map</title>
+<meta name="description" content="Tick the organisations you use in Singapore to see which had a data breach, what may have been exposed, and what to do next.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23e76624'/><circle cx='8' cy='8' r='3' fill='white'/></svg>">
+<link rel="stylesheet" href="records.css">
+<link rel="stylesheet" href="check.css">
+</head>
+<body>
+<header>
+  <nav><a href="index.html">Map</a> <a href="check.html" aria-current="page">Was I affected?</a> <a href="records.html">Records and charts</a></nav>
+  <h1>Was I affected?</h1>
+  <p class="lead">Tick the organisations you use, or have used. Your choices stay in this browser and are never sent anywhere.</p>
+</header>
+<main class="check-page">
+  <section id="picker" aria-label="Organisations">
+    <label for="find">Find an organisation</label>
+    <input type="search" id="find" placeholder="Bank, telco, shop, clinic…">
+    <div id="orgs"></div>
+    <p id="none" hidden>Not listed. That means no incident on record here since July 2026, not that your data is safe.</p>
+    <div class="actions"><a href="#result" id="jump">See results</a><button type="button" id="clear">Clear all</button></div>
+  </section>
+  <section id="result" aria-live="polite"></section>
+</main>
+<script type="module" src="check.js"></script>
+</body>
+</html>
