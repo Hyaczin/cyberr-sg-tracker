@@ -1,0 +1,49 @@
+.lessons{--c1:#257de0;--c2:#f47230;--c3:#00b894;--mute:#c4c4c1}
+@media(prefers-color-scheme:dark){.lessons{--c1:#338ced;--c2:#e76624;--c3:#00a888;--mute:#4b4b4b}}
+.panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:24px}
+.panels>section{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px;margin:0;display:flex;flex-direction:column}
+.panels h2{font-size:16px;font-weight:500;margin:0 0 20px;color:var(--ink2)}
+.panels h2 b{display:block;font-size:36px;line-height:1.15;font-weight:650;color:var(--ink)}
+.small{color:var(--ink2);font-size:14px;margin:auto 0 0;padding-top:16px}
+.waffle{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;max-width:440px}
+.sq{display:block;aspect-ratio:1;border-radius:4px;background:var(--mute)}
+.sq.flaw{background:var(--c1)}.sq.stolen_access{background:var(--c2)}.sq.ransomware{background:var(--c3)}
+.sq:hover,.sq:focus-visible,.node:focus-visible,.chips a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.key{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;padding:0;margin:16px 0 0;font-size:14px}
+.key li{display:flex;align-items:center;gap:7px}.key .sq{width:12px;border-radius:3px;outline:0}
+.stacks{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:end}
+.stacks>div{display:flex;flex-direction:column;align-items:center;text-align:center;font-size:13px;color:var(--ink2)}
+.stacks b{color:var(--ink);font-size:16px;margin-bottom:6px}
+.stacks .pile{display:grid;grid-template-columns:repeat(2,24px);gap:4px;direction:ltr;padding-bottom:8px}
+.stacks .sq{background:var(--c1)}
+.stacks .label{border-top:1px solid var(--line);width:100%;padding-top:6px}
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 70px minmax(0,1fr);align-items:center;margin:auto 0}
+.flow svg{width:100%;height:174px}.flow path{fill:none;stroke:var(--c2);stroke-width:2;vector-effect:non-scaling-stroke}
+.node{display:flex;flex-direction:column;justify-content:center;min-height:50px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:14px;background:var(--bg)}
+.node.hot{border:2px solid var(--c2);min-height:76px}.node b{font-size:18px}
+.ends{display:grid;gap:12px}
+.lessons .hbar{grid-template-columns:150px 1fr;cursor:default;font-size:15px;padding:5px 0}.lessons .hbar:hover i{opacity:1}
+.lessons .big-head{font-size:24px;margin:44px 0 16px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cards article{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:22px;display:flex;flex-direction:column}
+.cards svg{width:64px;height:64px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.cards .hot{stroke:var(--c2)}.cards .fill{fill:var(--surface)}
+.cards h3{font-size:18px;line-height:1.3;margin:0 0 6px}.cards p{margin:0 0 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{font-size:14px;text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:3px 9px;background:var(--bg)}.chips a:hover{text-decoration:underline}
+.cards .chips{margin-top:auto}
+.cards details{margin-top:14px;font-size:14px}.cards summary{display:list-item;list-style:revert;padding:0;color:var(--ink2)}.cards summary::-webkit-details-marker{display:revert}.cards summary:hover{background:none;color:var(--ink)}
+.cards details p{margin:8px 0 0}
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));font-size:15px}
+.steps li{position:relative;border-top:3px solid var(--c1);padding:18px 20px 0 0}
+.steps li:before{content:"";position:absolute;top:-9px;left:0;width:15px;height:15px;border-radius:50%;background:var(--c1)}
+.steps b{display:block;font-size:22px;line-height:1.2}.steps strong{display:block;margin:4px 0}
+.help{margin:18px 0 0}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+ .panels,.cards{grid-template-columns:minmax(0,1fr)}.panels>section,.cards article{padding:18px}
+ .flow{grid-template-columns:minmax(0,1fr) 36px minmax(0,1.2fr)}
+ .stacks{gap:4px}.stacks .pile{grid-template-columns:repeat(2,20px)}.stacks>div{font-size:12px}
+ .lessons .hbar{grid-template-columns:130px 1fr}
+ .steps{grid-template-columns:1fr;margin-left:7px}.steps li{border-top:0;border-left:3px solid var(--c1);padding:0 0 24px 22px}.steps li:before{top:4px;left:-9px}.steps li:last-child{border-color:transparent}
+}

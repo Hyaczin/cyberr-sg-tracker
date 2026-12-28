@@ -15,6 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="records.css">
+<link rel="stylesheet" href="lessons.css">
 </head>
 <body>
 <header>
@@ -23,40 +24,53 @@
   <p class="lead">What the breaches made public in Singapore since July 2026 have in common, and what to fix first.</p>
 </header>
 <main class="lessons">
-  <section id="stats" class="stats three" aria-label="Key numbers"></section>
-  <div class="charts">
-    <section><h2>How attackers got in</h2><div id="causes"></div><p class="note after">Confirmed incidents only. A cause is counted only when the organisation or a regulator gave one.</p></section>
-    <section><h2>Days from detection to going public</h2><div id="delays"></div><p class="note after" id="delay-note"></p></section>
+  <p id="problem" class="note-line" hidden>The figures could not be loaded. Refresh the page to try again.</p>
+  <div class="panels">
+    <section><h2><b id="n-cause">–</b> have no publicly stated cause</h2>
+      <div id="causes" class="waffle"></div><ul id="cause-key" class="key"></ul>
+      <p class="small">Each square is a confirmed incident. Select one to open it.</p></section>
+    <section><h2><b id="n-delay">–</b> is the typical time from detection to going public</h2>
+      <div id="delays" class="stacks"></div><p class="small" id="delay-note"></p></section>
+    <section><h2><b id="n-supplier">–</b> involved a supplier</h2>
+      <div class="flow"><div class="node hot"><b>Yotpo</b>1 supplier attacked</div>
+        <svg viewBox="0 0 100 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 75C50 75 50 25 100 25M0 75H100M0 75C50 75 50 125 100 125"/></svg>
+        <div class="ends"><a class="node" data-id="robinsons-2026">Robinsons</a><a class="node" data-id="ikea-singapore-2026">IKEA</a><a class="node" data-id="beyond-the-vines-2026">Beyond The Vines</a></div></div>
+      <p class="small">One attack on a supplier became a breach for three retailers.</p></section>
+    <section><h2><b id="n-id">–</b> involved NRIC or other ID numbers</h2>
+      <div id="data"></div><p class="small">Incidents involving each type of data. One incident can involve several.</p></section>
   </div>
 
-  <h2 class="big-head">Six lessons</h2>
-  <article><h3>Your suppliers hold your customers’ data</h3>
-    <p>One attack on Yotpo, a reviews and loyalty provider, reached <a data-id="robinsons-2026">Robinsons</a>, <a data-id="ikea-singapore-2026">IKEA</a> and <a data-id="beyond-the-vines-2026">Beyond The Vines</a>. None of their own systems was reported as breached, but it was their customers who had to be told.</p>
-    <p><b>Do this:</b> list every supplier that holds customer data. Send them only what they need, and agree how quickly they must tell you about a breach.</p></article>
-  <article><h3>Old and test data is still real data</h3>
-    <p>Real names and NRIC numbers sat in a test system used for the <a data-id="singapore-land-authority-2026">Singapore Land Authority</a>. <a data-id="koufu-2026">Koufu’s</a> breach came from a backup of a discontinued app, held by a former vendor. <a data-id="secura-group-2026">Secura’s</a> involved a shareholder list from 2023.</p>
-    <p><b>Do this:</b> delete data you no longer need. When a contract ends, get written confirmation that the supplier has deleted its copies. Never test with real records.</p></article>
-  <article><h3>Small setting changes open big doors</h3>
-    <p>At <a data-id="dcs-card-centre-2026">DCS Card Centre</a>, a restriction was removed to make another product work, which left internal connections reachable from the internet. At <a data-id="parking-sg-2026">Parking.sg</a>, a login setting let anyone sign up to an internal portal.</p>
-    <p><b>Do this:</b> after every change, check what can be reached from the internet. Turn off login methods you don’t use.</p></article>
-  <article><h3>A stolen login looks like a normal user</h3>
-    <p>Stolen credentials were used to pull about 340,000 diners’ records from <a data-id="atlas-kitchen-2026">Atlas Kitchen</a>.</p>
-    <p><b>Do this:</b> require multi-factor authentication for staff and suppliers, replace access keys regularly, and set alerts for unusually large downloads.</p></article>
-  <article><h3>Backups can be attacked too</h3>
-    <p>Ransomware encrypted the backups as well as the live systems at <a data-id="avelogic-2026">Avelogic</a> and <a data-id="gmp-recruitment-services-2026">GMP Recruitment</a>.</p>
-    <p><b>Do this:</b> keep one backup offline or unchangeable, and practise restoring from it.</p></article>
-  <article><h3>Not every breach is an attack</h3>
-    <p>Simple email mistakes exposed people’s details at <a data-id="bee-cheng-hiang-2026">Bee Cheng Hiang</a>, the <a data-id="national-cancer-centre-singapore-2026">National Cancer Centre</a> and the <a data-id="national-youth-council-2026">National Youth Council</a>.</p>
-    <p><b>Do this:</b> use a mailing tool that sends to each person separately. Send yourself a test and look at the actual email, not just the log.</p></article>
+  <h2 class="big-head">Six fixes to start with</h2>
+  <div class="cards">
+    <article><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="10" cy="24" r="6" class="hot"/><path d="M16 24h8M24 10v28M24 10h8M24 24h8M24 38h8"/><circle cx="37" cy="10" r="5"/><circle cx="37" cy="24" r="5"/><circle cx="37" cy="38" r="5"/></svg><h3>Limit what suppliers hold</h3><p>List every supplier with customer data. Agree how fast they must warn you.</p>
+      <div class="chips"><a data-id="robinsons-2026">Robinsons</a><a data-id="ikea-singapore-2026">IKEA</a><a data-id="beyond-the-vines-2026">Beyond The Vines</a></div>
+      <details><summary>What happened</summary><p>One attack on Yotpo, a reviews and loyalty provider, reached all three. None of their own systems was reported as breached.</p></details></article>
+    <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10h36v9H6zM9 19v21h30V19"/><path class="hot" d="M19 25l10 10M29 25L19 35"/></svg><h3>Delete old and test data</h3><p>Get written proof when a former supplier deletes its copies. Never test with real records.</p>
+      <div class="chips"><a data-id="singapore-land-authority-2026">Singapore Land Authority</a><a data-id="koufu-2026">Koufu</a><a data-id="secura-group-2026">Secura</a></div>
+      <details><summary>What happened</summary><p>Real names and NRIC numbers sat in a test system used for the Singapore Land Authority. Koufu’s breach came from a backup of a discontinued app, held by a former vendor. Secura’s involved a shareholder list from 2023.</p></details></article>
+    <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12h36M6 24h36M6 36h36"/><circle cx="16" cy="12" r="5" class="fill"/><circle cx="33" cy="24" r="5" class="fill hot"/><circle cx="21" cy="36" r="5" class="fill"/></svg><h3>Recheck settings after changes</h3><p>Check what the internet can reach. Turn off login methods you don’t use.</p>
+      <div class="chips"><a data-id="dcs-card-centre-2026">DCS Card Centre</a><a data-id="parking-sg-2026">Parking.sg</a></div>
+      <details><summary>What happened</summary><p>At DCS Card Centre, a restriction was removed to make another product work, which left internal connections reachable from the internet. At Parking.sg, a login setting let anyone sign up to an internal portal.</p></details></article>
+    <article><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="14" cy="24" r="8"/><path d="M22 24h20M35 24v8M42 24v6"/><circle cx="14" cy="24" r="2.5" class="hot"/></svg><h3>Make stolen logins useless</h3><p>Require multi-factor login for staff and suppliers. Set alerts for large downloads.</p>
+      <div class="chips"><a data-id="atlas-kitchen-2026">Atlas Kitchen</a></div>
+      <details><summary>What happened</summary><p>Stolen credentials were used to pull about 340,000 diners’ records.</p></details></article>
+    <article><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="8" width="16" height="32" rx="2"/><path d="M9 15h8M9 21h8"/><rect x="30" y="20" width="14" height="20" rx="2" /><path d="M34 26h6"/><path class="hot" d="M25.500 6v6M25.500 17v6M25.500 28v6M25.500 39v5"/></svg><h3>Keep one backup offline</h3><p>Ransomware can’t reach a disconnected copy. Practise restoring from it.</p>
+      <div class="chips"><a data-id="avelogic-2026">Avelogic</a><a data-id="gmp-recruitment-services-2026">GMP Recruitment</a></div>
+      <details><summary>What happened</summary><p>At both companies, ransomware encrypted the backups as well as the live systems.</p></details></article>
+    <article><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="11" width="38" height="27" rx="2"/><path class="hot" d="M5 13l19 15 19-15"/></svg><h3>Stop email slips</h3><p>Use a tool that emails each person separately. Test it on yourself first.</p>
+      <div class="chips"><a data-id="bee-cheng-hiang-2026">Bee Cheng Hiang</a><a data-id="national-cancer-centre-singapore-2026">National Cancer Centre</a><a data-id="national-youth-council-2026">National Youth Council</a></div>
+      <details><summary>What happened</summary><p>Simple email mistakes, not attacks, exposed people’s details at all three. They are not counted in the charts above.</p></details></article>
+  </div>
 
   <h2 class="big-head">If it happens to you</h2>
-  <ol class="todo">
-    <li><b>Contain it.</b> Cut off the access, keep the logs, and get specialist help.</li>
-    <li><b>Assess it quickly.</b> PDPC’s guide gives you up to 30 calendar days to work out whether a breach must be reported.</li>
-    <li><b>Tell PDPC within three calendar days</b> of deciding it is notifiable. That means it affects 500 or more people, or is likely to cause significant harm. <a href="https://www.pdpc.gov.sg/organisations/e-services/report-your-organisations-data-breach" rel="noopener">Report to PDPC</a></li>
-    <li><b>Tell the people affected</b> what was exposed and what they should do, in plain words.</li>
+  <ol class="steps">
+    <li><b>Now</b><strong>Contain it</strong>Cut off access, keep the logs, get specialist help.</li>
+    <li><b>Up to 30 days</b><strong>Assess it</strong>Work out whether it must be reported. Sooner is better.</li>
+    <li><b>Within 3 days</b><strong>Tell PDPC</strong>If it affects 500 or more people, or could cause significant harm. <a href="https://www.pdpc.gov.sg/organisations/e-services/report-your-organisations-data-breach" rel="noopener">Report it</a></li>
+    <li><b>As soon as you can</b><strong>Tell the people affected</strong>Say what was exposed and what they should do.</li>
   </ol>
-  <p>Official help: <a href="https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/data-breach-management-guide" rel="noopener">PDPC data breach guide</a>, <a href="https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-017/" rel="noopener">CSA advisory on recent incidents</a> and <a href="https://www.csa.gov.sg/our-programmes/support-for-enterprises/sg-cyber-safe-programme/cybersecurity-certification-for-organisations/cyber-essentials/" rel="noopener">CSA Cyber Essentials</a>, a starter standard for smaller companies.</p>
+  <p class="small">Calendar days. The 3 days start once you decide the breach must be reported.</p>
+  <p class="chips help"><a href="https://www.pdpc.gov.sg/organisations/resources/guidance-by-topic/data-breach-management-guide" rel="noopener">PDPC data breach guide</a><a href="https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-017/" rel="noopener">CSA advisory on recent incidents</a><a href="https://www.csa.gov.sg/our-programmes/support-for-enterprises/sg-cyber-safe-programme/cybersecurity-certification-for-organisations/cyber-essentials/" rel="noopener">CSA Cyber Essentials for smaller companies</a></p>
   <p class="note-line">General guidance, not legal advice. <a href="mailto:hello@hyaczin.com?subject=Mistake%20on%20the%20lessons%20page">Report a mistake</a><br>Independent project, not affiliated with CSA or any government agency.</p>
 </main>
 <script type="module" src="lessons.js"></script>
