@@ -41,26 +41,43 @@
   </div>
 
   <h2 class="big-head">Six fixes to start with</h2>
+  <p class="sub">Tick the ones you’ve done to see your score and a list to share with your team.</p>
   <div class="cards">
-    <article><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="10" cy="24" r="6" class="hot"/><path d="M16 24h8M24 10v28M24 10h8M24 24h8M24 38h8"/><circle cx="37" cy="10" r="5"/><circle cx="37" cy="24" r="5"/><circle cx="37" cy="38" r="5"/></svg><h3>Limit what suppliers hold</h3><p>List every supplier with customer data. Agree how fast they must warn you.</p>
+    <article data-fix="suppliers"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="10" cy="24" r="6" class="hot"/><path d="M16 24h8M24 10v28M24 10h8M24 24h8M24 38h8"/><circle cx="37" cy="10" r="5"/><circle cx="37" cy="24" r="5"/><circle cx="37" cy="38" r="5"/></svg><h3>Limit what suppliers hold</h3><p>List every supplier with customer data. Agree how fast they must warn you.</p>
       <div class="chips"><a data-id="robinsons-2026">Robinsons</a><a data-id="ikea-singapore-2026">IKEA</a><a data-id="beyond-the-vines-2026">Beyond The Vines</a></div>
-      <details><summary>What happened</summary><p>One attack on Yotpo, a reviews and loyalty provider, reached all three. None of their own systems was reported as breached.</p></details></article>
-    <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10h36v9H6zM9 19v21h30V19"/><path class="hot" d="M19 25l10 10M29 25L19 35"/></svg><h3>Delete old and test data</h3><p>Get written proof when a former supplier deletes its copies. Never test with real records.</p>
+      <details><summary>What happened</summary><p>One attack on Yotpo, a reviews and loyalty provider, reached all three. None of their own systems was reported as breached.</p></details>
+      <label class="done"><input type="checkbox"> We’ve done this</label></article>
+    <article data-fix="data"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 10h36v9H6zM9 19v21h30V19"/><path class="hot" d="M19 25l10 10M29 25L19 35"/></svg><h3>Delete old and test data</h3><p>Get written proof when a former supplier deletes its copies. Never test with real records.</p>
       <div class="chips"><a data-id="singapore-land-authority-2026">Singapore Land Authority</a><a data-id="koufu-2026">Koufu</a><a data-id="secura-group-2026">Secura</a></div>
-      <details><summary>What happened</summary><p>Real names and NRIC numbers sat in a test system used for the Singapore Land Authority. Koufu’s breach came from a backup of a discontinued app, held by a former vendor. Secura’s involved a shareholder list from 2023.</p></details></article>
-    <article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12h36M6 24h36M6 36h36"/><circle cx="16" cy="12" r="5" class="fill"/><circle cx="33" cy="24" r="5" class="fill hot"/><circle cx="21" cy="36" r="5" class="fill"/></svg><h3>Recheck settings after changes</h3><p>Check what the internet can reach. Turn off login methods you don’t use.</p>
+      <details><summary>What happened</summary><p>Real names and NRIC numbers sat in a test system used for the Singapore Land Authority. Koufu’s breach came from a backup of a discontinued app, held by a former vendor. Secura’s involved a shareholder list from 2023.</p></details>
+      <label class="done"><input type="checkbox"> We’ve done this</label></article>
+    <article data-fix="settings"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 12h36M6 24h36M6 36h36"/><circle cx="16" cy="12" r="5" class="fill"/><circle cx="33" cy="24" r="5" class="fill hot"/><circle cx="21" cy="36" r="5" class="fill"/></svg><h3>Recheck settings after changes</h3><p>Check what the internet can reach. Turn off login methods you don’t use.</p>
       <div class="chips"><a data-id="dcs-card-centre-2026">DCS Card Centre</a><a data-id="parking-sg-2026">Parking.sg</a></div>
-      <details><summary>What happened</summary><p>At DCS Card Centre, a restriction was removed to make another product work, which left internal connections reachable from the internet. At Parking.sg, a login setting let anyone sign up to an internal portal.</p></details></article>
-    <article><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="14" cy="24" r="8"/><path d="M22 24h20M35 24v8M42 24v6"/><circle cx="14" cy="24" r="2.5" class="hot"/></svg><h3>Make stolen logins useless</h3><p>Require multi-factor login for staff and suppliers. Set alerts for large downloads.</p>
+      <details><summary>What happened</summary><p>At DCS Card Centre, a restriction was removed to make another product work, which left internal connections reachable from the internet. At Parking.sg, a login setting let anyone sign up to an internal portal.</p></details>
+      <label class="done"><input type="checkbox"> We’ve done this</label></article>
+    <article data-fix="logins"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="14" cy="24" r="8"/><path d="M22 24h20M35 24v8M42 24v6"/><circle cx="14" cy="24" r="2.5" class="hot"/></svg><h3>Make stolen logins useless</h3><p>Require multi-factor login for staff and suppliers. Set alerts for large downloads.</p>
       <div class="chips"><a data-id="atlas-kitchen-2026">Atlas Kitchen</a></div>
-      <details><summary>What happened</summary><p>Stolen credentials were used to pull about 340,000 diners’ records.</p></details></article>
-    <article><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="8" width="16" height="32" rx="2"/><path d="M9 15h8M9 21h8"/><rect x="30" y="20" width="14" height="20" rx="2" /><path d="M34 26h6"/><path class="hot" d="M25.500 6v6M25.500 17v6M25.500 28v6M25.500 39v5"/></svg><h3>Keep one backup offline</h3><p>Ransomware can’t reach a disconnected copy. Practise restoring from it.</p>
+      <details><summary>What happened</summary><p>Stolen credentials were used to pull about 340,000 diners’ records.</p></details>
+      <label class="done"><input type="checkbox"> We’ve done this</label></article>
+    <article data-fix="backup"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="8" width="16" height="32" rx="2"/><path d="M9 15h8M9 21h8"/><rect x="30" y="20" width="14" height="20" rx="2" /><path d="M34 26h6"/><path class="hot" d="M25.500 6v6M25.500 17v6M25.500 28v6M25.500 39v5"/></svg><h3>Keep one backup offline</h3><p>Ransomware can’t reach a disconnected copy. Practise restoring from it.</p>
       <div class="chips"><a data-id="avelogic-2026">Avelogic</a><a data-id="gmp-recruitment-services-2026">GMP Recruitment</a></div>
-      <details><summary>What happened</summary><p>At both companies, ransomware encrypted the backups as well as the live systems.</p></details></article>
-    <article><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="11" width="38" height="27" rx="2"/><path class="hot" d="M5 13l19 15 19-15"/></svg><h3>Stop email slips</h3><p>Use a tool that emails each person separately. Test it on yourself first.</p>
+      <details><summary>What happened</summary><p>At both companies, ransomware encrypted the backups as well as the live systems.</p></details>
+      <label class="done"><input type="checkbox"> We’ve done this</label></article>
+    <article data-fix="email"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="11" width="38" height="27" rx="2"/><path class="hot" d="M5 13l19 15 19-15"/></svg><h3>Stop email slips</h3><p>Use a tool that emails each person separately. Test it on yourself first.</p>
       <div class="chips"><a data-id="bee-cheng-hiang-2026">Bee Cheng Hiang</a><a data-id="national-cancer-centre-singapore-2026">National Cancer Centre</a><a data-id="national-youth-council-2026">National Youth Council</a></div>
-      <details><summary>What happened</summary><p>Simple email mistakes, not attacks, exposed people’s details at all three. They are not counted in the charts above.</p></details></article>
+      <details><summary>What happened</summary><p>Simple email mistakes, not attacks, exposed people’s details at all three. They are not counted in the charts above.</p></details>
+      <label class="done"><input type="checkbox"> We’ve done this</label></article>
   </div>
+
+  <section id="ready" class="ready" aria-labelledby="ready-h">
+    <div class="score"><h2 id="ready-h">How ready is your business?</h2>
+      <p id="score" aria-live="polite"><b>0 of 6</b> fixes done</p>
+      <div id="meter" class="meter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="small">A quick self-check, not a security audit. Your answers stay in this browser.</p></div>
+    <div class="plan"><h3 id="plan-h">Still to do</h3><ul id="plan"></ul>
+      <div class="actions"><button type="button" id="print">Print this list</button><button type="button" id="copy">Copy to share</button><span id="copied" role="status"></span></div></div>
+    <p class="print-only">From breachmap.hyaczin.com/lessons.html. General guidance, not legal advice or a security audit.</p>
+  </section>
 
   <h2 class="big-head">If it happens to you</h2>
   <ol class="steps">
@@ -74,5 +91,6 @@
   <p class="note-line">General guidance, not legal advice. <a href="mailto:hello@hyaczin.com?subject=Mistake%20on%20the%20lessons%20page">Report a mistake</a><br>Independent project, not affiliated with CSA or any government agency.</p>
 </main>
 <script type="module" src="lessons.js"></script>
+<script type="module" src="ready.js"></script>
 </body>
 </html>

@@ -47,3 +47,25 @@
  .lessons .hbar{grid-template-columns:130px 1fr}
  .steps{grid-template-columns:1fr;margin-left:7px}.steps li{border-top:0;border-left:3px solid var(--c1);padding:0 0 24px 22px}.steps li:before{top:4px;left:-9px}.steps li:last-child{border-color:transparent}
 }
+.sub{color:var(--ink2);margin:-8px 0 16px}
+.done{display:flex;align-items:center;gap:10px;margin:16px -22px -22px;padding:13px 22px;border-top:1px solid var(--line);font-size:15px;cursor:pointer}
+.done input{width:20px;height:20px;margin:0;accent-color:var(--c1)}
+.cards .is-done{border-color:var(--c1)}
+.ready{display:grid;grid-template-columns:2fr 3fr;gap:32px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:26px;margin:24px 0 0}
+.score{display:flex;flex-direction:column}.score h2{font-size:20px;margin:0 0 10px}
+#score{margin:0 0 14px;color:var(--ink2)}#score b{display:block;font-size:44px;line-height:1.1;color:var(--ink)}
+.meter{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}.meter i{height:18px;border-radius:4px;background:var(--mute)}.meter .on{background:var(--c1)}
+.plan h3{font-size:18px;margin:0 0 6px}.plan ul{list-style:none;padding:0;margin:0}
+.plan li{padding:9px 0;border-top:1px solid var(--line);font-size:15px}.plan li:first-child{border-top:0}.plan li b{display:block}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px;font-size:14px}
+.actions button{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 14px;cursor:pointer}.actions button:hover{border-color:var(--ink2)}
+.print-only{display:none}
+@media(max-width:760px){.done{margin:16px -18px -18px;padding:13px 18px}.ready{grid-template-columns:minmax(0,1fr);gap:24px;padding:18px}}
+@media print{
+ :root{color-scheme:light;--bg:#fff;--surface:#fff;--ink:#191919;--ink2:#5e5e5e;--line:#dededc}.lessons{--c1:#257de0;--mute:#c4c4c1}
+ body>header,.lessons>:not(#ready),.actions,.score .small{display:none}
+ .ready{display:block;border:0;padding:0;margin:0}.plan{margin-top:26px}.plan li{padding-left:30px;position:relative;break-inside:avoid}
+ .plan li:has(b):before{content:"";position:absolute;left:0;top:12px;width:15px;height:15px;border:1.5px solid var(--ink);border-radius:3px}
+ .meter{max-width:320px}.meter i{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .print-only{display:block;color:var(--ink2);font-size:13px;margin-top:24px}
+}
