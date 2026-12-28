@@ -1,0 +1,4 @@
+data/original/
+.vercel/
+node_modules/
+.env*

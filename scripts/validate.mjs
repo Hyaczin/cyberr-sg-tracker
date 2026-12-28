@@ -1,0 +1,43 @@
+// Checks public/data/incidents.json. Run: node scripts/validate.mjs
+import fs from 'node:fs';
+const file = process.argv[2] ?? 'public/data/incidents.json';
+const db = JSON.parse(fs.readFileSync(file, 'utf8'));
+const errors = [];
+const CATEGORIES = ['breach', 'incident', 'accidental', 'claim', 'enforcement'];
+const QUALIFIERS = ['about', 'up to', 'more than', 'exact'];
+const isDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d)) && new Date(d).toISOString().startsWith(d);
+const isUrl = u => { try { return new URL(u).protocol === 'https:'; } catch { return false; } };
+const ids = new Set(), names = new Set();
+
+if (!isDate(db.as_of)) errors.push('as_of is not a date');
+for (const r of db.incidents) {
+  const bad = m => errors.push(`${r.id ?? '?'} ${r.organisation ?? '?'}: ${m}`);
+  if (!/^SG-\d{4}-\d{3}$/.test(r.id)) bad('bad id');
+  if (ids.has(r.id)) bad('duplicate id'); ids.add(r.id);
+  const key = `${r.organisation?.toLowerCase()}|${r.dates?.disclosed}`;
+  if (names.has(key)) bad('possible duplicate'); names.add(key);
+  for (const f of ['organisation', 'sector', 'summary']) if (!r[f]?.trim()) bad(`missing ${f}`);
+  if (!CATEGORIES.includes(r.category)) bad(`unknown category ${r.category}`);
+  const d = r.dates ?? {};
+  if (!d.disclosed) bad('missing disclosed date');
+  for (const [k, v] of Object.entries(d)) if (v !== null) {
+    if (!isDate(v)) bad(`${k} is not a valid date`);
+    else if (v > db.as_of) bad(`${k} is in the future`);
+  }
+  if (d.disclosed < db.period.from || d.disclosed > db.period.to) bad('disclosed outside the tracked period');
+  if (d.incident && d.detected && d.incident > d.detected) bad('detected before it happened');
+  if (d.detected && d.detected > d.disclosed) bad('disclosed before it was detected');
+  if (d.incident && d.incident > d.disclosed) bad('disclosed before it happened');
+  if (d.updated && d.updated < d.disclosed) bad('updated before it was disclosed');
+  if (r.affected && (!Number.isInteger(r.affected.count) || r.affected.count < 1 || !QUALIFIERS.includes(r.affected.qualifier) || !r.affected.unit)) bad('bad affected');
+  if (!r.sources?.length) bad('no sources');
+  for (const s of r.sources ?? []) if (!isUrl(s.url) || !s.publisher) bad(`bad source ${s.url}`);
+  if (!r.sources?.some(s => s.checked)) bad('no source has been checked');
+  if (r.category === 'claim' && !r.needs_review) bad('claims must be marked needs_review');
+  if (r.needs_review !== Boolean(r.review_note)) bad('needs_review and review_note disagree');
+  for (const h of r.history ?? []) if (!isDate(h.date) || !h.note) bad('bad history entry');
+}
+for (const a of db.national_alerts) if (!isDate(a.date) || !isUrl(a.url) || !a.title) errors.push(`bad national alert ${a.title}`);
+
+if (errors.length) { console.error(errors.join('\n')); console.error(`FAILED: ${errors.length} problem(s)`); process.exit(1); }
+console.log(`OK: ${db.incidents.length} records, ${db.national_alerts.length} national alerts`);
