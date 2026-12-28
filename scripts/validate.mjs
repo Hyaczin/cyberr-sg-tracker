@@ -24,7 +24,8 @@ for (const r of db.incidents) {
     if (!isDate(v)) bad(`${k} is not a valid date`);
     else if (v > db.as_of) bad(`${k} is in the future`);
   }
-  if (d.disclosed < db.period.from || d.disclosed > db.period.to) bad('disclosed outside the tracked period');
+  if (d.disclosed < db.period.from) bad('disclosed before the tracked period');
+  if (r.id?.slice(3, 7) !== d.disclosed?.slice(0, 4)) bad('id year must match the year disclosed');
   if (d.incident && d.detected && d.incident > d.detected) bad('detected before it happened');
   if (d.detected && d.detected > d.disclosed) bad('disclosed before it was detected');
   if (d.incident && d.incident > d.disclosed) bad('disclosed before it happened');

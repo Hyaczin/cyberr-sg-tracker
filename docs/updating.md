@@ -1,0 +1,44 @@
+# How the data is updated
+
+A scheduled Claude task runs these steps. A person can follow them too.
+
+## 1. Find changes
+
+- Read `public/data/incidents.json` and `CHANGELOG.md` first.
+- Search the web for cyber incidents affecting organisations in Singapore since `as_of`, minus two days for overlap. Cover data breaches, ransomware, cyberattacks, PDPC decisions and undertakings, SGX announcements, and CSA, MAS and MOH alerts.
+- Search again for records less than 30 days old, for revised numbers, confirmed causes or new victims of the same supplier.
+- If a site refuses automated access, use another source. Do not work around the block.
+
+## 2. Decide what counts
+
+- `breach` or `incident`: the organisation, a regulator, or a news report quoting either one confirms it. Open at least one official or news source and read it.
+- `claim`: only a hacker group or leak site says so. Set `needs_review` and a `review_note`.
+- `accidental`: disclosed by mistake, with no attack. `enforcement`: a court case.
+- Leave out rumours, outages with no confirmed cyber cause, and incidents with no link to Singapore.
+- When unsure, use `needs_review`, or leave it out and mention it in the summary. Never guess.
+
+## 3. Write the record
+
+- Write summaries in your own words, in one to three plain sentences. Do not copy article text or headlines.
+- Unknown dates and numbers are `null`. Never replace a known value with `null`.
+- `disclosed` is the day it was first made public. IDs are `SG-<year disclosed>-<next number>` and never change.
+- Do not name individuals. Say "alleged" for anything not proven.
+- `location` is a published office address with real coordinates. Use `null` if unconfirmed. Never map a private home.
+- For an update, change the field, set `dates.updated` and add a `history` entry.
+- Set a source's `checked` to today only if you opened it and it names the organisation.
+- Set `as_of` to today.
+
+## 4. Log and check
+
+- Add an entry under today's date in `CHANGELOG.md` for each change: the record ID, organisation, what changed (old and new value) and why, with a source link.
+- Run `node scripts/validate.mjs`, commit, then run `node scripts/guard.mjs origin/main HEAD`.
+
+## 5. Publish
+
+- Push to a new branch named `claude/update-<date>-<time>`. Change only the data file and the change log.
+- GitHub runs the same checks and publishes if they pass. Vercel runs them once more before the site changes.
+- Confirm that `main` contains the commit. If it was refused, fix the cause. Never edit the checks to get past them.
+
+## Corrections from the owner
+
+Verify the correction against a source where possible, then apply it and log it. If it removes a record or a known value, add the line `Owner-Correction: yes` to the commit message.

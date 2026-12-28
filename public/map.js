@@ -113,7 +113,7 @@ function feed() {
     el('div', { className: 'feed-head' }, el('h2', { textContent: `Feed to ${fmt(today())}` }),
       el('p', { textContent: `${rows.length} record${rows.length === 1 ? '' : 's'}${off ? `, ${off} not on the map (no confirmed address)` : ''}` })),
     ...items.map(({ date, r, a }) => {
-      const day = fmt(date, { day: 'numeric', month: 'short' });
+      const day = fmt(date);
       if (a) return el('div', { className: 'item alert', style: 'cursor:default' }, dot('alert'), el('span', {}, el('strong', {}, link(a)), el('small', { textContent: `${day} · National alert, ${a.issuer}` })));
       const b = el('button', { type: 'button', className: 'item' }, dot(kindOf(r)),
         el('span', {}, el('strong', { textContent: short(r.organisation) }), el('small', { textContent: `${day} · ${CAT[r.category]}${r.needs_review ? ' (needs review)' : ''} · ${affected(r.affected)}` })));

@@ -61,7 +61,7 @@ function sectors(rows) {
 function row(r) {
   return el('details', { id: r.id },
     el('summary', {},
-      el('span', { textContent: fmt(r.dates.disclosed, { day: 'numeric', month: 'short' }) }),
+      el('span', { textContent: fmt(r.dates.disclosed) }),
       el('strong', { textContent: r.organisation }, r.needs_review ? el('span', { className: 'review', textContent: 'Needs review' }) : null),
       el('span', { textContent: CAT[r.category] }),
       el('span', { textContent: affected(r.affected) })),

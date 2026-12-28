@@ -1,0 +1,24 @@
+# Publishes automatic updates pushed to claude/* branches, but only if they pass every check.
+name: Publish update
+on:
+  push:
+    branches: ['claude/**']
+permissions:
+  contents: write
+concurrency: publish-update
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Check the update with the scripts from main
+        run: |
+          git worktree add ../main origin/main
+          node ../main/scripts/guard.mjs origin/main HEAD
+          node ../main/scripts/validate.mjs public/data/incidents.json
+      - name: Publish
+        run: |
+          git push origin HEAD:main
+          git push origin --delete "$GITHUB_REF_NAME"

@@ -23,6 +23,10 @@ Then open http://localhost:8080. Opening `index.html` directly will not work, be
 - Never change an existing `id`. New records take the next number.
 - A source's `checked` date means the page was fetched and names the organisation. `null` means the site blocks automated checks.
 
+## Updates
+
+The data is updated automatically, following [docs/updating.md](docs/updating.md). Each update must pass `scripts/guard.mjs` and `scripts/validate.mjs` before it is published, and is logged in [CHANGELOG.md](CHANGELOG.md).
+
 ## Credits
 
 Inspired by [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view); no code from it is used. Map library: MapLibre GL JS (BSD-3-Clause, in `public/vendor/`). Map data: OpenFreeMap, OpenMapTiles and OpenStreetMap contributors. No API keys are needed.
