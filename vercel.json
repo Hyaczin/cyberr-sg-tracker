@@ -1,4 +1,4 @@
 {
-  "buildCommand": "node scripts/validate.mjs",
+  "buildCommand": "node scripts/validate.mjs && node scripts/build.mjs",
   "outputDirectory": "public"
 }

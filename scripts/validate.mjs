@@ -5,6 +5,8 @@ const db = JSON.parse(fs.readFileSync(file, 'utf8'));
 const errors = [];
 const CATEGORIES = ['breach', 'incident', 'accidental', 'claim', 'enforcement'];
 const QUALIFIERS = ['about', 'up to', 'more than', 'exact'];
+const CAUSES = ['flaw', 'stolen_access', 'ransomware', 'human_error', 'not_disclosed'];
+const slugs = new Set();
 const isDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d)) && new Date(d).toISOString().startsWith(d);
 const isUrl = u => { try { return new URL(u).protocol === 'https:'; } catch { return false; } };
 const ids = new Set(), names = new Set();
@@ -18,6 +20,11 @@ for (const r of db.incidents) {
   if (names.has(key)) bad('possible duplicate'); names.add(key);
   for (const f of ['organisation', 'sector', 'summary']) if (!r[f]?.trim()) bad(`missing ${f}`);
   if (!CATEGORIES.includes(r.category)) bad(`unknown category ${r.category}`);
+  if (!/^[a-z0-9-]+-\d{4}$/.test(r.slug ?? '')) bad('bad slug');
+  if (slugs.has(r.slug)) bad('duplicate slug, add something to tell them apart'); slugs.add(r.slug);
+  const noCause = r.category === 'claim' || r.category === 'enforcement';
+  if (noCause ? r.cause !== null : !CAUSES.includes(r.cause)) bad('bad cause');
+  if (r.cause && r.cause !== 'not_disclosed' && !r.cause_note) bad('a known cause needs a cause_note');
   const d = r.dates ?? {};
   if (!d.disclosed) bad('missing disclosed date');
   for (const [k, v] of Object.entries(d)) if (v !== null) {

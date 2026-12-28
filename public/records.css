@@ -62,3 +62,18 @@ dt{color:var(--ink2)}dd{margin:0}
  dl{grid-template-columns:100px 1fr}
  #filters label{flex:1 1 140px}#filters .grow{flex-basis:100%}
 }
+.article,.lessons{padding-bottom:48px}
+.article{max-width:1120px}.article>*{max-width:760px}
+.article .summary{font-size:19px;line-height:1.5;margin:20px 0}
+.article dl{font-size:16px;gap:8px 16px;margin-bottom:20px}
+.article h2{margin:28px 0 8px}.article ul{padding-left:20px;margin:0}.article li{margin-bottom:4px}
+.note-line{color:var(--ink2);font-size:14px;margin-top:20px}
+.stats.three{grid-template-columns:repeat(3,1fr)}
+.hbar.still{cursor:default}.hbar.still:hover i{opacity:1}.lessons .hbar{grid-template-columns:200px 1fr}
+.hbar i.muted{background:var(--ink2);opacity:.45}.hbar.still:hover i.muted{opacity:.45}
+.note.after{margin:14px 0 0}
+.lessons .big-head{font-size:24px;margin:40px 0 12px}
+.lessons article{max-width:760px;margin-bottom:26px}
+.lessons h3{font-size:18px;margin:0 0 6px}.lessons article p{margin:0 0 8px}
+.lessons .todo,.lessons>p{max-width:760px}.todo{padding-left:22px}.todo li{margin-bottom:8px}
+@media(max-width:760px){.stats.three{grid-template-columns:1fr}.stats.three div{border-left:0}.stats.three div+div{border-top:1px solid var(--line)}.lessons .hbar{grid-template-columns:130px 1fr}nav{flex-wrap:wrap}}

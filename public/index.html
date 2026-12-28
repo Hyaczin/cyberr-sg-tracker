@@ -5,14 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SG Breach Map: cyber attacks and data breaches in Singapore</title>
 <meta name="description" content="An interactive map and timeline of cyber attacks and data breaches affecting organisations in Singapore since July 2026.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23e76624'/><circle cx='8' cy='8' r='3' fill='white'/></svg>">
+<link rel="canonical" href="https://breachmap.hyaczin.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SG Breach Map">
+<meta property="og:title" content="SG Breach Map">
+<meta property="og:description" content="Cyber attacks and data breaches in Singapore, mapped and sourced.">
+<meta property="og:url" content="https://breachmap.hyaczin.com/">
+<meta property="og:image" content="https://breachmap.hyaczin.com/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="map.css">
 </head>
 <body>
 <header>
   <h1>SG Breach Map</h1>
-  <nav><a href="index.html" aria-current="page">Map</a><a href="check.html">Was I affected?</a><a href="records.html">Records and charts</a></nav>
+  <nav><a href="index.html" aria-current="page">Map</a> <a href="check.html">Was I affected?</a> <a href="lessons.html">For businesses</a> <a href="records.html">Records</a></nav>
   <dl id="readouts">
     <div><dt>Confirmed incidents</dt><dd id="r-total">–</dd></div>
     <div><dt>Last 30 days</dt><dd id="r-month">–</dd></div>
@@ -30,7 +38,7 @@
   <label class="check"><input type="checkbox" id="tilt" checked> 3D buildings</label>
   <button type="button" id="reset">Whole island</button>
   <p class="note">Bigger dots mean more people or records affected. Hollow dots mean the number was not given.</p>
-  <p class="note">Independent project, not affiliated with CSA or any government agency.</p>
+  <p class="note">Independent project, not affiliated with CSA or any government agency. <a href="mailto:hello@hyaczin.com?subject=Mistake%20on%20SG%20Breach%20Map">Report a mistake</a></p>
 </aside>
 <main>
   <div id="map"></div>

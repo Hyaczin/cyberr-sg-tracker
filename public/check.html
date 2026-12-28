@@ -5,13 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Was I affected? | SG Breach Map</title>
 <meta name="description" content="Tick the organisations you use in Singapore to see which had a data breach, what may have been exposed, and what to do next.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23e76624'/><circle cx='8' cy='8' r='3' fill='white'/></svg>">
+<link rel="canonical" href="https://breachmap.hyaczin.com/check.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SG Breach Map">
+<meta property="og:title" content="Was I affected? Check breaches in Singapore">
+<meta property="og:description" content="Tick the organisations you use to see what may have been exposed, and what to do next.">
+<meta property="og:url" content="https://breachmap.hyaczin.com/check.html">
+<meta property="og:image" content="https://breachmap.hyaczin.com/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="records.css">
 <link rel="stylesheet" href="check.css">
 </head>
 <body>
 <header>
-  <nav><a href="index.html">Map</a> <a href="check.html" aria-current="page">Was I affected?</a> <a href="records.html">Records and charts</a></nav>
+  <nav><a href="index.html">Map</a> <a href="check.html" aria-current="page">Was I affected?</a> <a href="lessons.html">For businesses</a> <a href="records.html">Records</a></nav>
   <h1>Was I affected?</h1>
   <p class="lead">Tick the organisations you use, or have used. Your choices stay in this browser and are never sent anywhere.</p>
 </header>
@@ -24,6 +32,7 @@
     <div class="actions"><a href="#result" id="jump">See results</a><button type="button" id="clear">Clear all</button></div>
   </section>
   <section id="result" aria-live="polite"></section>
+  <p class="note-line">Independent project, not affiliated with CSA or any government agency. <a href="mailto:hello@hyaczin.com?subject=Mistake%20on%20SG%20Breach%20Map">Report a mistake</a></p>
 </main>
 <script type="module" src="check.js"></script>
 </body>

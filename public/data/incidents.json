@@ -7,6 +7,7 @@
   "incidents": [
     {
       "id": "SG-2026-001",
+      "slug": "singapore-land-authority-2026",
       "organisation": "Singapore Land Authority",
       "sector": "Government",
       "category": "breach",
@@ -51,10 +52,13 @@
         "lat": 1.31951,
         "lon": 103.84214,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-002",
+      "slug": "pokka-singapore-2026",
       "organisation": "Pokka Singapore",
       "sector": "Manufacturing",
       "category": "claim",
@@ -91,10 +95,13 @@
         "lat": 1.3319,
         "lon": 103.71051,
         "approximate": false
-      }
+      },
+      "cause": null,
+      "cause_note": null
     },
     {
       "id": "SG-2026-003",
+      "slug": "love-bonito-2026",
       "organisation": "Love, Bonito",
       "sector": "Retail",
       "category": "breach",
@@ -136,10 +143,13 @@
         "lat": 1.31943,
         "lon": 103.89752,
         "approximate": false
-      }
+      },
+      "cause": "flaw",
+      "cause_note": "A security flaw on the website allowed access to some accounts."
     },
     {
       "id": "SG-2026-004",
+      "slug": "avelogic-2026",
       "organisation": "Avelogic (SmartHRMS), including MUIS mosques and madrasahs",
       "sector": "Technology",
       "category": "incident",
@@ -186,10 +196,13 @@
         "lat": 1.34278,
         "lon": 103.8525,
         "approximate": false
-      }
+      },
+      "cause": "ransomware",
+      "cause_note": "Ransomware encrypted the system and its backups."
     },
     {
       "id": "SG-2026-005",
+      "slug": "housing-and-development-board-2026",
       "organisation": "Housing & Development Board (insider access case)",
       "sector": "Government",
       "category": "enforcement",
@@ -226,10 +239,13 @@
         "lat": 1.33199,
         "lon": 103.8485,
         "approximate": false
-      }
+      },
+      "cause": null,
+      "cause_note": null
     },
     {
       "id": "SG-2026-006",
+      "slug": "boustead-singapore-2026",
       "organisation": "Boustead Singapore (overseas unit)",
       "sector": "Engineering",
       "category": "incident",
@@ -266,10 +282,13 @@
         "lat": 1.33287,
         "lon": 103.89228,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-007",
+      "slug": "national-cancer-centre-singapore-2026",
       "organisation": "National Cancer Centre Singapore",
       "sector": "Healthcare",
       "category": "accidental",
@@ -314,10 +333,13 @@
         "lat": 1.28121,
         "lon": 103.83782,
         "approximate": false
-      }
+      },
+      "cause": "human_error",
+      "cause_note": "Recipients’ addresses were visible to one another."
     },
     {
       "id": "SG-2026-008",
+      "slug": "bee-cheng-hiang-2026",
       "organisation": "Bee Cheng Hiang",
       "sector": "Retail",
       "category": "accidental",
@@ -361,10 +383,13 @@
           "note": "First made public."
         }
       ],
-      "location": null
+      "location": null,
+      "cause": "human_error",
+      "cause_note": "A mailing script put many recipients in the same visible field."
     },
     {
       "id": "SG-2026-009",
+      "slug": "charles-and-keith-group-2026",
       "organisation": "Charles & Keith Group",
       "sector": "Retail",
       "category": "incident",
@@ -407,10 +432,13 @@
         "lat": 1.33601,
         "lon": 103.88999,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-010",
+      "slug": "simba-telecom-2026",
       "organisation": "SIMBA Telecom",
       "sector": "Telecommunications",
       "category": "breach",
@@ -457,10 +485,13 @@
         "lat": 1.33653,
         "lon": 103.90958,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-011",
+      "slug": "state-courts-2026",
       "organisation": "State Courts (IT vendor case)",
       "sector": "Government",
       "category": "enforcement",
@@ -497,10 +528,13 @@
         "lat": 1.28687,
         "lon": 103.84295,
         "approximate": false
-      }
+      },
+      "cause": null,
+      "cause_note": null
     },
     {
       "id": "SG-2026-012",
+      "slug": "national-youth-council-2026",
       "organisation": "National Youth Council",
       "sector": "Government",
       "category": "accidental",
@@ -554,10 +588,13 @@
         "lat": 1.33259,
         "lon": 103.84839,
         "approximate": false
-      }
+      },
+      "cause": "human_error",
+      "cause_note": "A file was sent to the wrong email address."
     },
     {
       "id": "SG-2026-013",
+      "slug": "ocean-network-express-2026",
       "organisation": "Ocean Network Express",
       "sector": "Maritime",
       "category": "claim",
@@ -594,10 +631,13 @@
         "lat": 1.27746,
         "lon": 103.85269,
         "approximate": false
-      }
+      },
+      "cause": null,
+      "cause_note": null
     },
     {
       "id": "SG-2026-014",
+      "slug": "alliance-medinet-2026",
       "organisation": "Alliance Medinet",
       "sector": "Healthcare",
       "category": "breach",
@@ -647,10 +687,13 @@
         "lat": 1.33775,
         "lon": 103.75888,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-015",
+      "slug": "dcs-card-centre-2026",
       "organisation": "DCS Card Centre",
       "sector": "Finance",
       "category": "breach",
@@ -704,10 +747,13 @@
         "lat": 1.29941,
         "lon": 103.86018,
         "approximate": false
-      }
+      },
+      "cause": "flaw",
+      "cause_note": "Internal connections were left reachable from the internet after a setting was changed."
     },
     {
       "id": "SG-2026-016",
+      "slug": "moneysmart-2026",
       "organisation": "MoneySmart",
       "sector": "Finance",
       "category": "breach",
@@ -751,10 +797,13 @@
         "lat": 1.30538,
         "lon": 103.79766,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-017",
+      "slug": "singapore-airlines-2026",
       "organisation": "Singapore Airlines (via Amadeus)",
       "sector": "Aviation",
       "category": "breach",
@@ -800,10 +849,13 @@
         "lat": 1.37722,
         "lon": 103.99729,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-018",
+      "slug": "m1-2026",
       "organisation": "M1",
       "sector": "Telecommunications",
       "category": "breach",
@@ -853,10 +905,13 @@
         "lat": 1.32515,
         "lon": 103.74907,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-019",
+      "slug": "doctor-anywhere-2026",
       "organisation": "Doctor Anywhere",
       "sector": "Healthcare",
       "category": "breach",
@@ -895,10 +950,13 @@
         "lat": 1.27363,
         "lon": 103.80135,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-020",
+      "slug": "our-second-nature-2026",
       "organisation": "Our Second Nature",
       "sector": "Retail",
       "category": "breach",
@@ -942,10 +1000,13 @@
         "lat": 1.34276,
         "lon": 103.85098,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-021",
+      "slug": "fullerton-health-2026",
       "organisation": "Fullerton Health",
       "sector": "Healthcare",
       "category": "breach",
@@ -996,10 +1057,13 @@
         "lat": 1.29129,
         "lon": 103.85753,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-022",
+      "slug": "sph-media-2026",
       "organisation": "SPH Media",
       "sector": "Media",
       "category": "breach",
@@ -1041,10 +1105,13 @@
         "lat": 1.34315,
         "lon": 103.84858,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-023",
+      "slug": "sats-2026",
       "organisation": "SATS (Tappee school meal app)",
       "sector": "Education",
       "category": "breach",
@@ -1086,10 +1153,13 @@
         "lat": 1.3414,
         "lon": 103.98451,
         "approximate": false
-      }
+      },
+      "cause": "flaw",
+      "cause_note": "A flaw in the vendor’s app was exploited."
     },
     {
       "id": "SG-2026-024",
+      "slug": "minmed-group-2026",
       "organisation": "Minmed Group",
       "sector": "Healthcare",
       "category": "incident",
@@ -1126,10 +1196,13 @@
         "lat": 1.33317,
         "lon": 103.90496,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-025",
+      "slug": "dementia-singapore-2026",
       "organisation": "Dementia Singapore (CARA app)",
       "sector": "Healthcare",
       "category": "breach",
@@ -1171,10 +1244,13 @@
         "lat": 1.31435,
         "lon": 103.86218,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-026",
+      "slug": "agency-for-integrated-care-2026",
       "organisation": "Agency for Integrated Care",
       "sector": "Healthcare",
       "category": "breach",
@@ -1220,10 +1296,13 @@
         "lat": 1.27894,
         "lon": 103.84572,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-027",
+      "slug": "visa-asia-pacific-2026",
       "organisation": "Visa Asia-Pacific",
       "sector": "Finance",
       "category": "breach",
@@ -1271,10 +1350,13 @@
         "lat": 1.27837,
         "lon": 103.84869,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-028",
+      "slug": "ymca-of-singapore-2026",
       "organisation": "YMCA of Singapore",
       "sector": "Social services",
       "category": "breach",
@@ -1320,10 +1402,13 @@
         "lat": 1.29764,
         "lon": 103.84811,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-029",
+      "slug": "gmp-recruitment-services-2026",
       "organisation": "GMP Recruitment Services",
       "sector": "Recruitment",
       "category": "breach",
@@ -1376,10 +1461,13 @@
         "lat": 1.28225,
         "lon": 103.85128,
         "approximate": false
-      }
+      },
+      "cause": "ransomware",
+      "cause_note": "Ransomware encrypted servers and backups."
     },
     {
       "id": "SG-2026-030",
+      "slug": "azalea-investment-management-2026",
       "organisation": "Azalea Investment Management",
       "sector": "Finance",
       "category": "breach",
@@ -1438,10 +1526,13 @@
         "lat": 1.29921,
         "lon": 103.85778,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-031",
+      "slug": "uob-kay-hian-2026",
       "organisation": "UOB Kay Hian",
       "sector": "Finance",
       "category": "breach",
@@ -1498,10 +1589,13 @@
         "lat": 1.29279,
         "lon": 103.84307,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-032",
+      "slug": "zero1-2026",
       "organisation": "Zero1",
       "sector": "Telecommunications",
       "category": "breach",
@@ -1545,10 +1639,13 @@
         "lat": 1.33433,
         "lon": 103.8871,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-033",
+      "slug": "the-assembly-place-2026",
       "organisation": "The Assembly Place (Campus website)",
       "sector": "Real estate",
       "category": "breach",
@@ -1587,10 +1684,13 @@
         "lat": 1.29707,
         "lon": 103.85593,
         "approximate": true
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-034",
+      "slug": "secura-group-2026",
       "organisation": "Secura Group",
       "sector": "Security services",
       "category": "breach",
@@ -1634,10 +1734,13 @@
         "lat": 1.27555,
         "lon": 103.79776,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-035",
+      "slug": "instarem-2026",
       "organisation": "Instarem (Nium)",
       "sector": "Finance",
       "category": "incident",
@@ -1690,10 +1793,13 @@
         "lat": 1.27765,
         "lon": 103.84763,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-036",
+      "slug": "ichange-2026",
       "organisation": "iChange (Intraco)",
       "sector": "Finance",
       "category": "incident",
@@ -1730,10 +1836,13 @@
         "lat": 1.33287,
         "lon": 103.89228,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-037",
+      "slug": "atlas-kitchen-2026",
       "organisation": "Atlas Kitchen",
       "sector": "Technology",
       "category": "breach",
@@ -1773,10 +1882,13 @@
           "note": "First made public."
         }
       ],
-      "location": null
+      "location": null,
+      "cause": "stolen_access",
+      "cause_note": "Stolen access credentials were used to retrieve records."
     },
     {
       "id": "SG-2026-038",
+      "slug": "changi-airport-group-2026",
       "organisation": "Changi Airport Group",
       "sector": "Aviation",
       "category": "breach",
@@ -1836,10 +1948,13 @@
         "lat": 1.35379,
         "lon": 103.99045,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-039",
+      "slug": "james-cook-university-singapore-2026",
       "organisation": "James Cook University Singapore",
       "sector": "Education",
       "category": "breach",
@@ -1882,10 +1997,13 @@
         "lat": 1.31536,
         "lon": 103.87603,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-040",
+      "slug": "sgcarmart-mycarforum-2026",
       "organisation": "Sgcarmart / MyCarForum",
       "sector": "Technology",
       "category": "breach",
@@ -1923,10 +2041,13 @@
           "note": "First made public."
         }
       ],
-      "location": null
+      "location": null,
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-041",
+      "slug": "koufu-2026",
       "organisation": "Koufu (EAT app)",
       "sector": "Food and beverage",
       "category": "breach",
@@ -1972,10 +2093,13 @@
         "lat": 1.42844,
         "lon": 103.79915,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-042",
+      "slug": "parking-sg-2026",
       "organisation": "Parking.sg (Open Government Products)",
       "sector": "Government",
       "category": "breach",
@@ -2019,10 +2143,13 @@
         "lat": 1.29795,
         "lon": 103.85019,
         "approximate": false
-      }
+      },
+      "cause": "flaw",
+      "cause_note": "A login setting let anyone sign up to an internal portal."
     },
     {
       "id": "SG-2026-043",
+      "slug": "chan-brothers-2026",
       "organisation": "Chan Brothers",
       "sector": "Travel",
       "category": "breach",
@@ -2067,10 +2194,13 @@
         "lat": 1.28497,
         "lon": 103.84643,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-044",
+      "slug": "swee-lee-2026",
       "organisation": "Swee Lee",
       "sector": "Retail",
       "category": "breach",
@@ -2106,10 +2236,13 @@
           "note": "First made public."
         }
       ],
-      "location": null
+      "location": null,
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-045",
+      "slug": "robinsons-2026",
       "organisation": "Robinsons",
       "sector": "Retail",
       "category": "breach",
@@ -2143,10 +2276,13 @@
           "note": "First made public."
         }
       ],
-      "location": null
+      "location": null,
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-046",
+      "slug": "drinkies-sg-2026",
       "organisation": "Drinkies.sg (Asia Pacific Breweries)",
       "sector": "Food and beverage",
       "category": "breach",
@@ -2189,10 +2325,13 @@
         "lat": 1.34534,
         "lon": 103.63955,
         "approximate": true
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-047",
+      "slug": "myrepublic-2026",
       "organisation": "MyRepublic",
       "sector": "Telecommunications",
       "category": "breach",
@@ -2234,10 +2373,13 @@
         "lat": 1.33677,
         "lon": 103.84876,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-048",
+      "slug": "moneymax-2026",
       "organisation": "MoneyMax",
       "sector": "Finance",
       "category": "incident",
@@ -2274,10 +2416,13 @@
         "lat": 1.33825,
         "lon": 103.96522,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-049",
+      "slug": "beyond-the-vines-2026",
       "organisation": "Beyond The Vines",
       "sector": "Retail",
       "category": "breach",
@@ -2316,10 +2461,13 @@
         "lat": 1.29108,
         "lon": 103.82552,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-050",
+      "slug": "angra-wine-and-spirit-2026",
       "organisation": "Angra Wine & Spirit",
       "sector": "Food and beverage",
       "category": "incident",
@@ -2356,10 +2504,13 @@
         "lat": 1.27186,
         "lon": 103.83665,
         "approximate": false
-      }
+      },
+      "cause": "stolen_access",
+      "cause_note": "The company’s WhatsApp account was taken over."
     },
     {
       "id": "SG-2026-051",
+      "slug": "seedly-2026",
       "organisation": "Seedly",
       "sector": "Finance",
       "category": "breach",
@@ -2406,10 +2557,13 @@
         "lat": 1.27385,
         "lon": 103.84621,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-052",
+      "slug": "ikea-singapore-2026",
       "organisation": "IKEA Singapore",
       "sector": "Retail",
       "category": "breach",
@@ -2448,10 +2602,13 @@
         "lat": 1.28787,
         "lon": 103.80605,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-053",
+      "slug": "rolex-2026",
       "organisation": "Rolex (Singapore customers)",
       "sector": "Retail",
       "category": "breach",
@@ -2493,10 +2650,13 @@
         "lat": 1.3039,
         "lon": 103.83474,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-054",
+      "slug": "aspial-lifestyle-2026",
       "organisation": "Aspial Lifestyle",
       "sector": "Retail",
       "category": "breach",
@@ -2535,10 +2695,13 @@
         "lat": 1.33368,
         "lon": 103.89703,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-055",
+      "slug": "capitastar-2026",
       "organisation": "CapitaStar (CapitaLand)",
       "sector": "Real estate",
       "category": "breach",
@@ -2579,10 +2742,13 @@
         "lat": 1.27765,
         "lon": 103.84763,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-056",
+      "slug": "nhg-health-2026",
       "organisation": "NHG Health",
       "sector": "Healthcare",
       "category": "breach",
@@ -2605,7 +2771,7 @@
         "Contact details",
         "Health-related information"
       ],
-      "supplier": null,
+      "supplier": "Unnamed survey service vendor",
       "supplier_incident_id": null,
       "needs_review": false,
       "review_note": null,
@@ -2628,10 +2794,13 @@
         "lat": 1.32225,
         "lon": 103.84921,
         "approximate": true
-      }
+      },
+      "cause": "flaw",
+      "cause_note": "Early findings point to a weakness linked to a vendor’s customer survey service."
     },
     {
       "id": "SG-2026-057",
+      "slug": "mount-alvernia-hospital-2026",
       "organisation": "Mount Alvernia Hospital",
       "sector": "Healthcare",
       "category": "incident",
@@ -2668,10 +2837,13 @@
         "lat": 1.3422,
         "lon": 103.83793,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     },
     {
       "id": "SG-2026-058",
+      "slug": "wego-2026",
       "organisation": "Wego",
       "sector": "Travel",
       "category": "breach",
@@ -2714,10 +2886,13 @@
         "lat": 1.26477,
         "lon": 103.81921,
         "approximate": false
-      }
+      },
+      "cause": "flaw",
+      "cause_note": "A flaw in the hotel booking system was exploited."
     },
     {
       "id": "SG-2026-059",
+      "slug": "maybank-singapore-2026",
       "organisation": "Maybank Singapore",
       "sector": "Finance",
       "category": "breach",
@@ -2760,7 +2935,9 @@
         "lat": 1.28588,
         "lon": 103.85252,
         "approximate": false
-      }
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     }
   ],
   "national_alerts": [

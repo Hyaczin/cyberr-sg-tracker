@@ -22,6 +22,8 @@ Claude follows these steps when the owner asks for an update. A person can follo
 - Write summaries in your own words, in one to three plain sentences. Do not copy article text or headlines.
 - Unknown dates and numbers are `null`. Never replace a known value with `null`.
 - `disclosed` is the day it was first made public. IDs are `SG-<year disclosed>-<next number>` and never change.
+- `cause` is `flaw`, `stolen_access`, `ransomware` or `human_error`, with a short `cause_note`, only when the organisation or a regulator said so. Otherwise use `not_disclosed`. Use `null` for claims and court cases.
+- `slug` is the page address, such as `koufu-2026`. It must be unique and never change.
 - Do not name individuals. Say "alleged" for anything not proven.
 - `location` is a published office address with real coordinates. Use `null` if unconfirmed. Never map a private home.
 - For an update, change the field, set `dates.updated` and add a `history` entry.

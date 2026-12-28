@@ -32,6 +32,7 @@ for (const r of after.incidents) {
   if (ownerAsked) continue;
   if (o.affected && !r.affected) bad('a known number was removed');
   if (o.location && !r.location) bad('a known location was removed');
+  if (r.slug !== o.slug) bad('the page address was changed');
   if (r.sources.length < o.sources.length) bad('a source was removed');
   if (r.history.length < o.history.length) bad('update history was removed');
 }

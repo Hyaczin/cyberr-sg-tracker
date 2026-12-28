@@ -1,6 +1,7 @@
 // Helpers shared by the map and records pages.
 export const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter(k => k != null)); return n; };
 export const CAT = { breach: 'Data breach', incident: 'Security incident', accidental: 'Accidental disclosure', claim: 'Unverified claim', enforcement: 'Court case' };
+export const CAUSE = { flaw: 'Security flaw or wrong setting', stolen_access: 'Stolen or misused login', ransomware: 'Ransomware', human_error: 'Human error', not_disclosed: 'Not disclosed' };
 export const fmt = (d, o = { day: 'numeric', month: 'short', year: 'numeric' }) => new Date(d + 'T00:00Z').toLocaleDateString('en-SG', { ...o, timeZone: 'UTC' });
 export const num = n => n.toLocaleString('en-SG');
 export const affected = a => a ? `${a.qualifier === 'exact' ? '' : a.qualifier[0].toUpperCase() + a.qualifier.slice(1) + ' '}${num(a.count)} ${a.unit}` : 'Number not given';
@@ -16,6 +17,7 @@ export function detail(r) {
     ['Detected', d.detected && fmt(d.detected)],
     ['Made public', fmt(d.disclosed)],
     ['Data involved', r.data_types.join(', ')],
+    ['How', r.cause && (r.cause_note ?? CAUSE[r.cause])],
     ['Supplier', r.supplier],
     ['Office', r.location ? r.location.address + (r.location.approximate ? ' (approximate position)' : '') : 'No confirmed address, so not on the map'],
     ['Needs review', r.review_note],
@@ -25,7 +27,9 @@ export function detail(r) {
   const hist = el('dd'); r.history.forEach(h => hist.append(el('div', { textContent: `${fmt(h.date)}: ${h.note}` })));
   return [el('p', { textContent: r.summary }),
     el('dl', {}, ...facts.flatMap(([k, v]) => [el('dt', { textContent: k }), el('dd', { textContent: v })]),
-      el('dt', { textContent: 'Updates' }), hist, el('dt', { textContent: 'Sources' }), src)];
+      el('dt', { textContent: 'Updates' }), hist, el('dt', { textContent: 'Sources' }), src),
+    el('p', {}, el('a', { href: `incident/${r.slug}.html`, textContent: 'Page to share' }), ' · ',
+      el('a', { href: `mailto:hello@hyaczin.com?subject=${encodeURIComponent(`Mistake in ${r.id} (${r.organisation})`)}`, textContent: 'Report a mistake' }))];
 }
 
 export async function load() {

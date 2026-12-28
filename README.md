@@ -4,13 +4,16 @@ Cyber attacks and data breaches in Singapore, mapped and sourced. Independent pr
 
 A static site mapping and listing cyber attacks and data breaches affecting organisations in Singapore, made public since 1 July 2026.
 
-- `public/` is the whole site: `index.html` is the map and timeline, `check.html` is the "Was I affected?" checker, `records.html` is the charts and searchable list. `public/data/incidents.json` is the data and the only file to edit for updates.
+- `public/` is the whole site: `index.html` is the map and timeline, `check.html` is the "Was I affected?" checker, `lessons.html` is for businesses, `records.html` is the charts and searchable list. `public/data/incidents.json` is the data and the only file to edit for updates.
 - `scripts/validate.mjs` checks the data.
 
 ## Run it
 
     python -m http.server 8080 --bind 127.0.0.1 -d public
     node scripts/validate.mjs
+    node scripts/build.mjs
+
+`build.mjs` creates a page for each incident in `public/incident/`. Vercel runs it on every publish.
 
 Then open http://localhost:8080. Opening `index.html` directly will not work, because browsers block it from loading the data file.
 

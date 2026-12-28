@@ -2,3 +2,5 @@ data/original/
 .vercel/
 node_modules/
 .env*
+public/incident/
+public/sitemap.xml
