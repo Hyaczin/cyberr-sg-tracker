@@ -1,8 +1,10 @@
-# Singapore cyber incident tracker
+# SG Breach Map
 
-A static site listing cyber attacks and data breaches affecting organisations in Singapore, made public since 1 July 2026.
+Cyber attacks and data breaches in Singapore, mapped and sourced. Independent project, not affiliated with CSA or any government agency.
 
-- `public/` is the whole site. `public/data/incidents.json` is the data and the only file to edit for updates.
+A static site mapping and listing cyber attacks and data breaches affecting organisations in Singapore, made public since 1 July 2026.
+
+- `public/` is the whole site: `index.html` is the map and timeline, `records.html` is the charts and searchable list. `public/data/incidents.json` is the data and the only file to edit for updates.
 - `scripts/validate.mjs` checks the data.
 
 ## Run it
@@ -17,8 +19,13 @@ Then open http://localhost:8080. Opening `index.html` directly will not work, be
 - `category` is `breach`, `incident` (attack confirmed, data impact unknown or none), `accidental`, `claim` (hacker claim only) or `enforcement` (court case).
 - Only `breach` and `incident` records without `needs_review` count in the headline numbers.
 - `disclosed` is when it was first made public. Leave unknown dates and numbers as `null`; never guess.
+- `location` is the organisation's published office address, not where an attack happened. Use `null` if no address is confirmed, and never map a private home.
 - Never change an existing `id`. New records take the next number.
 - A source's `checked` date means the page was fetched and names the organisation. `null` means the site blocks automated checks.
+
+## Credits
+
+Inspired by [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view); no code from it is used. Map library: MapLibre GL JS (BSD-3-Clause, in `public/vendor/`). Map data: OpenFreeMap, OpenMapTiles and OpenStreetMap contributors. No API keys are needed.
 
 ## Known gaps
 

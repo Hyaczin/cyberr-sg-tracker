@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Records and charts | SG Breach Map</title>
+<meta name="description" content="Cyber attacks and data breaches affecting organisations in Singapore, made public since July 2026, with sources.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23257de0'/><path d='M4 12V8M8 12V4M12 12V6' stroke='white' stroke-width='2'/></svg>">
+<link rel="stylesheet" href="records.css">
+</head>
+<body>
+<header>
+  <nav><a href="index.html">Map</a> <a href="records.html" aria-current="page">Records and charts</a></nav>
+  <h1>SG Breach Map</h1>
+  <p class="lead">Cyber attacks and data breaches made public since 1 July 2026. <span id="asof"></span></p>
+</header>
+<main>
+  <section id="stats" class="stats" aria-label="Headline numbers"></section>
+  <div class="charts">
+    <section><h2>Confirmed incidents by week made public</h2><div id="weekly"></div></section>
+    <section><h2>Confirmed incidents by sector</h2><div id="sectors"></div></section>
+  </div>
+  <section>
+    <h2>All records</h2>
+    <form id="filters" onsubmit="return false">
+      <label class="grow">Search <input type="search" id="q" placeholder="Organisation, supplier or data type"></label>
+      <label>Type <select id="cat"></select></label>
+      <label>Sector <select id="sector"></select></label>
+      <label>Sort <select id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="big">Most affected</option><option value="az">Organisation A–Z</option></select></label>
+    </form>
+    <p id="count" role="status"></p>
+    <div id="list"></div>
+  </section>
+  <div class="charts">
+    <section><h2>Breaches through a supplier</h2><ul id="suppliers" class="plain"></ul></section>
+    <section><h2>National alerts</h2><p class="note">Government warnings, not counted as incidents.</p><ul id="alerts" class="plain"></ul></section>
+  </div>
+  <section class="about">
+    <h2>How this is counted</h2>
+    <p>Headline numbers and charts cover confirmed breaches and security incidents only. Hacker claims without company confirmation, accidental disclosures, court cases and records needing review are listed but not counted.</p>
+    <p>Dates show when an incident was first made public, which can be weeks or months after it happened. Numbers affected are as reported by each organisation and may change. One person can appear in several incidents, so they are not added together.</p>
+    <p>Independent project, not affiliated with CSA or any government agency.</p>
+  </section>
+</main>
+<div id="tip" role="tooltip" hidden></div>
+<script type="module" src="records.js"></script>
+</body>
+</html>

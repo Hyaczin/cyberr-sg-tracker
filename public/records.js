@@ -1,12 +1,5 @@
+import { CAT, affected, counted, detail, el, fmt, link, load, num, tally } from './common.js';
 const $ = id => document.getElementById(id);
-// All text goes through textContent, so data can never inject HTML.
-const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter(k => k != null)); return n; };
-const CAT = { breach: 'Data breach', incident: 'Security incident', accidental: 'Accidental disclosure', claim: 'Unverified claim', enforcement: 'Court case' };
-const fmt = (d, o = { day: 'numeric', month: 'short', year: 'numeric' }) => new Date(d + 'T00:00Z').toLocaleDateString('en-SG', { ...o, timeZone: 'UTC' });
-const num = n => n.toLocaleString('en-SG');
-const affected = a => a ? `${a.qualifier === 'exact' ? '' : a.qualifier[0].toUpperCase() + a.qualifier.slice(1) + ' '}${num(a.count)} ${a.unit}` : 'Number not given';
-const counted = r => (r.category === 'breach' || r.category === 'incident') && !r.needs_review;
-const tally = xs => [...xs.reduce((m, x) => m.set(x, (m.get(x) ?? 0) + 1), new Map())].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 
 function tooltip(node, text) {
   const tip = $('tip');
@@ -65,29 +58,14 @@ function sectors(rows) {
   }
 }
 
-const link = s => el('a', { href: s.url, target: '_blank', rel: 'noopener noreferrer', textContent: s.publisher ?? s.title });
-
 function row(r) {
-  const d = r.dates, facts = [
-    ['Happened', d.incident && (d.incident_end ? `${fmt(d.incident)} to ${fmt(d.incident_end)}` : fmt(d.incident))],
-    ['Detected', d.detected && fmt(d.detected)],
-    ['Data involved', r.data_types.join(', ')],
-    ['Supplier', r.supplier],
-    ['Needs review', r.review_note],
-  ].filter(f => f[1]);
-  const src = el('dd');
-  r.sources.forEach((s, i) => src.append(i ? ', ' : '', link(s), s.checked ? '' : ' (not machine-checked)'));
-  const hist = el('dd'); r.history.forEach(h => hist.append(el('div', { textContent: `${fmt(h.date)}: ${h.note}` })));
   return el('details', { id: r.id },
     el('summary', {},
-      el('span', { textContent: fmt(d.disclosed, { day: 'numeric', month: 'short' }) }),
+      el('span', { textContent: fmt(r.dates.disclosed, { day: 'numeric', month: 'short' }) }),
       el('strong', { textContent: r.organisation }, r.needs_review ? el('span', { className: 'review', textContent: 'Needs review' }) : null),
       el('span', { textContent: CAT[r.category] }),
       el('span', { textContent: affected(r.affected) })),
-    el('div', { className: 'body' }, el('p', { textContent: r.summary }),
-      el('dl', {}, ...facts.flatMap(([k, v]) => [el('dt', { textContent: k }), el('dd', { textContent: v })]),
-        el('dt', { textContent: 'Updates' }), hist, el('dt', { textContent: 'Sources' }), src,
-        el('dt', { textContent: 'Record' }), el('dd', {}, el('a', { href: '#' + r.id, textContent: r.id })))));
+    el('div', { className: 'body' }, ...detail(r), r.location ? el('a', { href: 'index.html#' + r.id, textContent: 'Show on map' }) : null));
 }
 
 let db;
@@ -128,9 +106,7 @@ function start() {
 }
 
 try {
-  const res = await fetch('data/incidents.json');
-  if (!res.ok) throw new Error(res.status);
-  db = await res.json();
+  db = await load();
   start();
 } catch (e) {
   console.error(e);

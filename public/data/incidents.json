@@ -46,7 +46,13 @@
           "date": "2026-07-03",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Revenue House, 55 Newton Road",
+        "lat": 1.31951,
+        "lon": 103.84214,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-002",
@@ -80,7 +86,13 @@
           "date": "2026-07-18",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "39 Quality Road",
+        "lat": 1.3319,
+        "lon": 103.71051,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-003",
@@ -119,7 +131,13 @@
           "date": "2026-07-30",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Zhaolim Building, Eunos",
+        "lat": 1.31943,
+        "lon": 103.89752,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-004",
@@ -163,7 +181,13 @@
           "date": "2026-09-17",
           "note": "MUIS said 48 mosques and four madrasahs were affected, no ransom was paid, and there was no evidence of large-scale data theft."
         }
-      ]
+      ],
+      "location": {
+        "address": "Singapore Islamic Hub, 273 Braddell Road (MUIS)",
+        "lat": 1.34278,
+        "lon": 103.8525,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-005",
@@ -197,7 +221,13 @@
           "date": "2026-09-16",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "HDB Hub, 480 Lorong 6 Toa Payoh",
+        "lat": 1.33199,
+        "lon": 103.8485,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-006",
@@ -231,7 +261,13 @@
           "date": "2026-09-18",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Edward Boustead Centre, 82 Ubi Avenue 4",
+        "lat": 1.33287,
+        "lon": 103.89228,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-007",
@@ -273,7 +309,13 @@
           "date": "2026-09-19",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "30 Hospital Boulevard",
+        "lat": 1.28121,
+        "lon": 103.83782,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-008",
@@ -319,7 +361,8 @@
           "date": "2026-09-21",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": null
     },
     {
       "id": "SG-2026-009",
@@ -359,7 +402,13 @@
           "date": "2026-09-24",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "6 Tai Seng Link",
+        "lat": 1.33601,
+        "lon": 103.88999,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-010",
@@ -403,7 +452,13 @@
           "date": "2026-09-25",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Techview, 1 Kaki Bukit View",
+        "lat": 1.33653,
+        "lon": 103.90958,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-011",
@@ -437,7 +492,13 @@
           "date": "2026-09-28",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "1 Havelock Square",
+        "lat": 1.28687,
+        "lon": 103.84295,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-012",
@@ -488,7 +549,13 @@
           "date": "2026-10-07",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "HDB Hub Biz Three, 490 Lorong 6 Toa Payoh",
+        "lat": 1.33259,
+        "lon": 103.84839,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-013",
@@ -522,7 +589,13 @@
           "date": "2026-10-12",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Marina One East Tower, 7 Straits View",
+        "lat": 1.27746,
+        "lon": 103.85269,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-014",
@@ -569,7 +642,13 @@
           "date": "2026-10-26",
           "note": "The group said KPMG had validated the security fixes."
         }
-      ]
+      ],
+      "location": {
+        "address": "The Elitist, 25 Bukit Batok Crescent",
+        "lat": 1.33775,
+        "lon": 103.75888,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-015",
@@ -620,7 +699,13 @@
           "date": "2026-10-26",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "The Plaza, Beach Road",
+        "lat": 1.29941,
+        "lon": 103.86018,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-016",
@@ -661,7 +746,13 @@
           "date": "2026-11-03",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "8 Commonwealth Lane",
+        "lat": 1.30538,
+        "lon": 103.79766,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-017",
@@ -704,7 +795,13 @@
           "date": "2026-11-03",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Airline House, 25 Airline Road",
+        "lat": 1.37722,
+        "lon": 103.99729,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-018",
@@ -751,7 +848,13 @@
           "date": "2026-11-06",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "10 International Business Park",
+        "lat": 1.32515,
+        "lon": 103.74907,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-019",
@@ -787,7 +890,13 @@
           "date": "2026-11-06",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "mTower, 460 Alexandra Road",
+        "lat": 1.27363,
+        "lon": 103.80135,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-020",
@@ -828,7 +937,13 @@
           "date": "2026-11-08",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "970 Toa Payoh North",
+        "lat": 1.34276,
+        "lon": 103.85098,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-021",
@@ -876,7 +991,13 @@
           "date": "2026-11-14",
           "note": "Number affected given as about 140,000 records, of which about 43,000 were for expired work passes."
         }
-      ]
+      ],
+      "location": {
+        "address": "Marina Square, 6 Raffles Boulevard",
+        "lat": 1.29129,
+        "lon": 103.85753,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-022",
@@ -915,7 +1036,13 @@
           "date": "2026-11-10",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "News Centre, 1000 Toa Payoh North",
+        "lat": 1.34315,
+        "lon": 103.84858,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-023",
@@ -954,7 +1081,13 @@
           "date": "2026-11-10",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "SATS Inflight Catering Centre 1, 20 Airport Boulevard",
+        "lat": 1.3414,
+        "lon": 103.98451,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-024",
@@ -988,7 +1121,13 @@
           "date": "2026-11-11",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "8 Kaki Bukit Avenue 1",
+        "lat": 1.33317,
+        "lon": 103.90496,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-025",
@@ -1027,7 +1166,13 @@
           "date": "2026-11-11",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "BS Bendemeer Centre, 20 Bendemeer Road",
+        "lat": 1.31435,
+        "lon": 103.86218,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-026",
@@ -1070,7 +1215,13 @@
           "date": "2026-11-12",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "MND Complex, 5 Maxwell Road",
+        "lat": 1.27894,
+        "lon": 103.84572,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-027",
@@ -1115,7 +1266,13 @@
           "date": "2026-11-19",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "71 Robinson Road",
+        "lat": 1.27837,
+        "lon": 103.84869,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-028",
@@ -1158,7 +1315,13 @@
           "date": "2026-11-21",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "1 Orchard Road",
+        "lat": 1.29764,
+        "lon": 103.84811,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-029",
@@ -1208,7 +1371,13 @@
           "date": "2026-11-25",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "One Finlayson Green",
+        "lat": 1.28225,
+        "lon": 103.85128,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-030",
@@ -1264,7 +1433,13 @@
           "date": "2026-12-01",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Duo Tower, 3 Fraser Street",
+        "lat": 1.29921,
+        "lon": 103.85778,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-031",
@@ -1318,7 +1493,13 @@
           "date": "2026-12-22",
           "note": "Number affected revised from about 85,000 to about 95,000."
         }
-      ]
+      ],
+      "location": {
+        "address": "UE Square, 83 Clemenceau Avenue",
+        "lat": 1.29279,
+        "lon": 103.84307,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-032",
@@ -1359,7 +1540,13 @@
           "date": "2026-12-03",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Harper Point, 25 Harper Road",
+        "lat": 1.33433,
+        "lon": 103.8871,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-033",
@@ -1395,7 +1582,13 @@
           "date": "2026-12-04",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "1 Middle Road",
+        "lat": 1.29707,
+        "lon": 103.85593,
+        "approximate": true
+      }
     },
     {
       "id": "SG-2026-034",
@@ -1436,7 +1629,13 @@
           "date": "2026-12-04",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "38 Alexandra Terrace",
+        "lat": 1.27555,
+        "lon": 103.79776,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-035",
@@ -1486,7 +1685,13 @@
           "date": "2026-12-18",
           "note": "Reported that consumer services will close for good on 31 January 2027."
         }
-      ]
+      ],
+      "location": {
+        "address": "Capital Tower, 168 Robinson Road",
+        "lat": 1.27765,
+        "lon": 103.84763,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-036",
@@ -1520,7 +1725,13 @@
           "date": "2026-12-06",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Edward Boustead Centre, 82 Ubi Avenue 4 (Intraco)",
+        "lat": 1.33287,
+        "lon": 103.89228,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-037",
@@ -1562,7 +1773,8 @@
           "date": "2026-12-09",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": null
     },
     {
       "id": "SG-2026-038",
@@ -1619,7 +1831,13 @@
           "date": "2026-12-15",
           "note": "Stolen data linked to flights completed before 1 August 2026; no image files taken."
         }
-      ]
+      ],
+      "location": {
+        "address": "Changi Airport Terminal 2",
+        "lat": 1.35379,
+        "lon": 103.99045,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-039",
@@ -1659,7 +1877,13 @@
           "date": "2026-12-10",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "149 Sims Drive",
+        "lat": 1.31536,
+        "lon": 103.87603,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-040",
@@ -1699,7 +1923,8 @@
           "date": "2026-12-13",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": null
     },
     {
       "id": "SG-2026-041",
@@ -1742,7 +1967,13 @@
           "date": "2026-12-15",
           "note": "Koufu publicly confirmed the breach and explained the delay in disclosing it."
         }
-      ]
+      ],
+      "location": {
+        "address": "1 Woodlands Height",
+        "lat": 1.42844,
+        "lon": 103.79915,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-042",
@@ -1783,7 +2014,13 @@
           "date": "2026-12-14",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Lazada One, 51 Bras Basah Road",
+        "lat": 1.29795,
+        "lon": 103.85019,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-043",
@@ -1825,7 +2062,13 @@
           "date": "2026-12-15",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Fook Hai Building, 150 South Bridge Road",
+        "lat": 1.28497,
+        "lon": 103.84643,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-044",
@@ -1863,7 +2106,8 @@
           "date": "2026-12-16",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": null
     },
     {
       "id": "SG-2026-045",
@@ -1899,7 +2143,8 @@
           "date": "2026-12-17",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": null
     },
     {
       "id": "SG-2026-046",
@@ -1939,7 +2184,13 @@
           "date": "2026-12-17",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "459 Jalan Ahmad Ibrahim",
+        "lat": 1.34534,
+        "lon": 103.63955,
+        "approximate": true
+      }
     },
     {
       "id": "SG-2026-047",
@@ -1978,7 +2229,13 @@
           "date": "2026-12-18",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Jackson Square, 11 Lorong 3 Toa Payoh",
+        "lat": 1.33677,
+        "lon": 103.84876,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-048",
@@ -2012,7 +2269,13 @@
           "date": "2026-12-18",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "7 Changi Business Park Vista",
+        "lat": 1.33825,
+        "lon": 103.96522,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-049",
@@ -2048,7 +2311,13 @@
           "date": "2026-12-18",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "2 Alexandra Road",
+        "lat": 1.29108,
+        "lon": 103.82552,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-050",
@@ -2082,7 +2351,13 @@
           "date": "2026-12-18",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "39 Keppel Road",
+        "lat": 1.27186,
+        "lon": 103.83665,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-051",
@@ -2126,7 +2401,13 @@
           "date": "2026-12-18",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "EON Shenton, 70 Shenton Way",
+        "lat": 1.27385,
+        "lon": 103.84621,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-052",
@@ -2162,7 +2443,13 @@
           "date": "2026-12-20",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "317 Alexandra Road",
+        "lat": 1.28787,
+        "lon": 103.80605,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-053",
@@ -2201,7 +2488,13 @@
           "date": "2026-12-20",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Tong Building, 302 Orchard Road",
+        "lat": 1.3039,
+        "lon": 103.83474,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-054",
@@ -2237,7 +2530,13 @@
           "date": "2026-12-21",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Aspial One, 55 Ubi Avenue 3",
+        "lat": 1.33368,
+        "lon": 103.89703,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-055",
@@ -2275,7 +2574,13 @@
           "date": "2026-12-23",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "Capital Tower, 168 Robinson Road",
+        "lat": 1.27765,
+        "lon": 103.84763,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-056",
@@ -2318,7 +2623,13 @@
           "date": "2026-12-24",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "1 Mandalay Road",
+        "lat": 1.32225,
+        "lon": 103.84921,
+        "approximate": true
+      }
     },
     {
       "id": "SG-2026-057",
@@ -2352,7 +2663,13 @@
           "date": "2026-12-26",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "820 Thomson Road",
+        "lat": 1.3422,
+        "lon": 103.83793,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-058",
@@ -2392,7 +2709,13 @@
           "date": "2026-12-27",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "HarbourFront Tower One",
+        "lat": 1.26477,
+        "lon": 103.81921,
+        "approximate": false
+      }
     },
     {
       "id": "SG-2026-059",
@@ -2432,7 +2755,13 @@
           "date": "2026-12-27",
           "note": "First made public."
         }
-      ]
+      ],
+      "location": {
+        "address": "2 Battery Road",
+        "lat": 1.28588,
+        "lon": 103.85252,
+        "approximate": false
+      }
     }
   ],
   "national_alerts": [
@@ -2458,7 +2787,8 @@
       "date": "2026-12-23",
       "issuer": "CSA",
       "title": "National Cyber Threat Alert Level raised to heightened",
-      "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416"
+      "url": "https://www.channelnewsasia.com/singapore/singapore-raises-cyber-threat-level-heightened-alert-6733416",
+      "threat_level": "Heightened"
     },
     {
       "date": "2026-12-27",

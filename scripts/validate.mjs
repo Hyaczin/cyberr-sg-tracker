@@ -30,6 +30,9 @@ for (const r of db.incidents) {
   if (d.incident && d.incident > d.disclosed) bad('disclosed before it happened');
   if (d.updated && d.updated < d.disclosed) bad('updated before it was disclosed');
   if (r.affected && (!Number.isInteger(r.affected.count) || r.affected.count < 1 || !QUALIFIERS.includes(r.affected.qualifier) || !r.affected.unit)) bad('bad affected');
+  const l = r.location;
+  if (l === undefined) bad('location must be set, or null if unknown');
+  if (l && (!l.address || !(l.lat > 1.15 && l.lat < 1.48) || !(l.lon > 103.6 && l.lon < 104.1))) bad('location is outside Singapore or has no address');
   if (!r.sources?.length) bad('no sources');
   for (const s of r.sources ?? []) if (!isUrl(s.url) || !s.publisher) bad(`bad source ${s.url}`);
   if (!r.sources?.some(s => s.checked)) bad('no source has been checked');

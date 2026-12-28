@@ -3,44 +3,54 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Singapore cyber incident tracker</title>
-<meta name="description" content="Cyber attacks and data breaches affecting organisations in Singapore, made public since July 2026, with sources.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23257de0'/><path d='M4 12V8M8 12V4M12 12V6' stroke='white' stroke-width='2'/></svg>">
-<link rel="stylesheet" href="style.css">
+<title>SG Breach Map: cyber attacks and data breaches in Singapore</title>
+<meta name="description" content="An interactive map and timeline of cyber attacks and data breaches affecting organisations in Singapore since July 2026.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23e76624'/><circle cx='8' cy='8' r='3' fill='white'/></svg>">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="map.css">
 </head>
 <body>
 <header>
-  <h1>Singapore cyber incident tracker</h1>
-  <p class="lead">Cyber attacks and data breaches made public since 1 July 2026. <span id="asof"></span></p>
+  <h1>SG Breach Map</h1>
+  <nav><a href="index.html" aria-current="page">Map</a><a href="records.html">Records and charts</a></nav>
+  <dl id="readouts">
+    <div><dt>Confirmed incidents</dt><dd id="r-total">–</dd></div>
+    <div><dt>Last 30 days</dt><dd id="r-month">–</dd></div>
+    <div><dt>National threat level</dt><dd id="r-level">–</dd></div>
+  </dl>
 </header>
+<aside id="layers" aria-label="Layers and filters">
+  <h2>Show</h2>
+  <div id="kinds"></div>
+  <label class="check"><input type="checkbox" id="supplier"> Only breaches through a supplier</label>
+  <h2>Filter</h2>
+  <label>Search <input type="search" id="q" placeholder="Organisation or data type"></label>
+  <label>Sector <select id="sector"></select></label>
+  <h2>View</h2>
+  <label class="check"><input type="checkbox" id="tilt" checked> 3D buildings</label>
+  <button type="button" id="reset">Whole island</button>
+  <p class="note">Bigger dots mean more people or records affected. Hollow dots mean the number was not given.</p>
+  <p class="note">Independent project, not affiliated with CSA or any government agency.</p>
+</aside>
 <main>
-  <section id="stats" class="stats" aria-label="Headline numbers"></section>
-  <div class="charts">
-    <section><h2>Confirmed incidents by week made public</h2><div id="weekly"></div></section>
-    <section><h2>Confirmed incidents by sector</h2><div id="sectors"></div></section>
-  </div>
-  <section>
-    <h2>All records</h2>
-    <form id="filters" onsubmit="return false">
-      <label class="grow">Search <input type="search" id="q" placeholder="Organisation, supplier or data type"></label>
-      <label>Type <select id="cat"></select></label>
-      <label>Sector <select id="sector"></select></label>
-      <label>Sort <select id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="big">Most affected</option><option value="az">Organisation A–Z</option></select></label>
-    </form>
-    <p id="count" role="status"></p>
-    <div id="list"></div>
-  </section>
-  <div class="charts">
-    <section><h2>Breaches through a supplier</h2><ul id="suppliers" class="plain"></ul></section>
-    <section><h2>National alerts</h2><p class="note">Government warnings, not counted as incidents.</p><ul id="alerts" class="plain"></ul></section>
-  </div>
-  <section class="about">
-    <h2>How this is counted</h2>
-    <p>Headline numbers and charts cover confirmed breaches and security incidents only. Hacker claims without company confirmation, accidental disclosures, court cases and records needing review are listed but not counted.</p>
-    <p>Dates show when an incident was first made public, which can be weeks or months after it happened. Numbers affected are as reported by each organisation and may change. One person can appear in several incidents, so they are not added together.</p>
-  </section>
+  <div id="map"></div>
+  <p id="pin-note">Dots mark an organisation’s office, not where an attack happened.</p>
 </main>
+<section id="panel" aria-label="Incident feed"></section>
+<footer>
+  <div id="controls">
+    <button type="button" id="play">Play</button>
+    <label>Speed <select id="speed"><option value="1">1×</option><option value="2">2×</option><option value="4">4×</option></select></label>
+    <output id="date"></output>
+    <button type="button" id="latest">Latest</button>
+  </div>
+  <div id="track">
+    <div id="bars"></div><div id="marks"></div><div id="head"></div>
+    <input type="range" id="range" min="0" step="1" aria-label="Timeline date">
+  </div>
+  <div id="months" aria-hidden="true"></div>
+</footer>
 <div id="tip" role="tooltip" hidden></div>
-<script type="module" src="app.js"></script>
+<script type="module" src="map.js"></script>
 </body>
 </html>
