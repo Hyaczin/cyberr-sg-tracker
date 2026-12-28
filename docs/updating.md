@@ -1,6 +1,6 @@
 # How the data is updated
 
-A scheduled Claude task runs these steps. A person can follow them too.
+Claude follows these steps when the owner asks for an update. A person can follow them too.
 
 ## 1. Find changes
 

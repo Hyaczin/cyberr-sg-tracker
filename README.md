@@ -25,7 +25,7 @@ Then open http://localhost:8080. Opening `index.html` directly will not work, be
 
 ## Updates
 
-The data is updated automatically, following [docs/updating.md](docs/updating.md). Each update must pass `scripts/guard.mjs` and `scripts/validate.mjs` before it is published, and is logged in [CHANGELOG.md](CHANGELOG.md).
+The data is updated by hand with help from Claude, following [docs/updating.md](docs/updating.md). Updates pushed to a `claude/` branch must pass `scripts/guard.mjs` and `scripts/validate.mjs` before they are published. Every change is logged in [CHANGELOG.md](CHANGELOG.md).
 
 ## Credits
 
