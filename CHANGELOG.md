@@ -2,6 +2,11 @@
 
 Every change to the incident data, newest first. Times are Singapore time.
 
+## 2026-12-29
+
+- SG-2026-060 Endowus: added as a confirmed breach. Files were downloaded on 24 December using a vendor’s access, and clients were told on 29 December ([AsiaOne](https://www.asiaone.com/singapore/endowus-clients-personal-info-exposed-nightfall-security-incident)). The number affected was not stated. No map location, because the office address could not be confirmed. The confirmed total goes from 51 to 52.
+- SG-2026-057 Mount Alvernia Hospital: number affected changed from unknown to about 12,300 patient records that may have been accessed. Added the data types, the date it was detected (24 December) and a new summary, following the hospital’s 28 December statement ([Malay Mail](https://www.malaymail.com/news/singapore/2026/12/29/names-phone-numbers-and-birth-dates-12300-patients-potentially-affected-by-singapore-hospital-data-breach/248822), [MustShareNews](https://mustsharenews.com/mount-alvernia-data-breach/)).
+
 ## 2026-12-28
 
 - SG-2026-009 Charles & Keith Group: moved from "needs review" to confirmed, because the company’s own statement could now be read ([statement](https://www.charleskeithgroup.com/wp-content/uploads/2026/09/CKG-Notice-Statement_ENG.pdf)). The confirmed total goes from 50 to 51.

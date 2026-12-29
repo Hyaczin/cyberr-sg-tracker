@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "period": {
     "from": "2026-07-01"
   },
@@ -2848,16 +2848,25 @@
       "organisation": "Mount Alvernia Hospital",
       "sector": "Healthcare",
       "category": "incident",
-      "summary": "The hospital said it is managing an IT security incident. The nature and impact have not been disclosed.",
+      "summary": "An online services portal holding personal information was accessed without authorisation. Early findings are that about 12,300 patient records may have been accessed. The hospital found no evidence that medical records or financial information were accessed.",
       "dates": {
         "incident": null,
         "incident_end": null,
-        "detected": null,
+        "detected": "2026-12-24",
         "disclosed": "2026-12-26",
-        "updated": null
+        "updated": "2026-12-28"
       },
-      "affected": null,
-      "data_types": [],
+      "affected": {
+        "count": 12300,
+        "qualifier": "about",
+        "unit": "patient records"
+      },
+      "data_types": [
+        "Names",
+        "Phone numbers",
+        "Encrypted NRIC numbers",
+        "Dates of birth"
+      ],
       "supplier": null,
       "supplier_incident_id": null,
       "needs_review": false,
@@ -2868,12 +2877,28 @@
           "type": "official",
           "url": "https://mtalvernia.sg/news/it-security-incident/",
           "checked": "2026-12-28"
+        },
+        {
+          "publisher": "Malay Mail",
+          "type": "news",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/29/names-phone-numbers-and-birth-dates-12300-patients-potentially-affected-by-singapore-hospital-data-breach/248822",
+          "checked": "2026-12-29"
+        },
+        {
+          "publisher": "MustShareNews",
+          "type": "news",
+          "url": "https://mustsharenews.com/mount-alvernia-data-breach/",
+          "checked": "2026-12-29"
         }
       ],
       "history": [
         {
           "date": "2026-12-26",
           "note": "First made public."
+        },
+        {
+          "date": "2026-12-28",
+          "note": "Hospital said about 12,300 patient records may have been accessed through an online services portal."
         }
       ],
       "location": {
@@ -2982,6 +3007,55 @@
       },
       "cause": "not_disclosed",
       "cause_note": null
+    },
+    {
+      "id": "SG-2026-060",
+      "slug": "endowus-2026",
+      "organisation": "Endowus",
+      "sector": "Finance",
+      "category": "breach",
+      "summary": "Files were downloaded from internal document storage using access held by Nightfall, a security vendor. Endowus found no evidence of unauthorised access to its app or website, including client accounts, investments or cash.",
+      "dates": {
+        "incident": "2026-12-24",
+        "incident_end": null,
+        "detected": null,
+        "disclosed": "2026-12-29",
+        "updated": null
+      },
+      "affected": null,
+      "data_types": [
+        "Names",
+        "Email addresses",
+        "Account statuses",
+        "Amounts invested or deposited"
+      ],
+      "supplier": "Nightfall",
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "AsiaOne",
+          "type": "news",
+          "url": "https://www.asiaone.com/singapore/endowus-clients-personal-info-exposed-nightfall-security-incident",
+          "checked": "2026-12-29"
+        },
+        {
+          "publisher": "The Business Times (via Longbridge)",
+          "type": "news",
+          "url": "https://longbridge.com/en/news/309930221",
+          "checked": "2026-12-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "note": "First made public."
+        }
+      ],
+      "location": null,
+      "cause": "stolen_access",
+      "cause_note": "An unauthorised party used a vendor’s access to download files."
     }
   ],
   "national_alerts": [
