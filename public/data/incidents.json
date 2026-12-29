@@ -3121,14 +3121,17 @@
         "incident_end": null,
         "detected": null,
         "disclosed": "2026-12-29",
-        "updated": null
+        "updated": "2026-12-29"
       },
       "affected": null,
       "data_types": [
         "Names",
         "Email addresses",
         "Account statuses",
-        "Amounts invested or deposited"
+        "Amounts invested or deposited",
+        "Residency statuses",
+        "Broker account numbers",
+        "Funding sources"
       ],
       "supplier": "Nightfall",
       "supplier_incident_id": null,
@@ -3146,12 +3149,22 @@
           "type": "news",
           "url": "https://longbridge.com/en/news/309930221",
           "checked": "2026-12-29"
+        },
+        {
+          "publisher": "Yahoo News Singapore",
+          "type": "news",
+          "url": "https://sg.news.yahoo.com/endowus-hit-data-breach-security-033433762.html",
+          "checked": "2026-12-29"
         }
       ],
       "history": [
         {
           "date": "2026-12-29",
           "note": "First made public."
+        },
+        {
+          "date": "2026-12-29",
+          "note": "Added residency statuses, broker account numbers and funding sources to the data involved."
         }
       ],
       "location": null,
@@ -3207,6 +3220,121 @@
         "address": "210 Middle Road",
         "lat": 1.30111,
         "lon": 103.85113,
+        "approximate": false
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
+    },
+    {
+      "id": "SG-2026-062",
+      "slug": "ihh-healthcare-singapore-2026",
+      "organisation": "IHH Healthcare Singapore",
+      "sector": "Healthcare",
+      "category": "breach",
+      "summary": "Some information submitted through website contact and feedback forms was accessed without authorisation, along with public corporate and doctor details. Online services were restricted from 25 December. The company said clinical operations and patient care were unaffected.",
+      "dates": {
+        "incident": null,
+        "incident_end": null,
+        "detected": null,
+        "disclosed": "2026-12-29",
+        "updated": null
+      },
+      "affected": null,
+      "data_types": [
+        "Information submitted through contact and feedback forms"
+      ],
+      "supplier": null,
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "Malay Mail",
+          "type": "news",
+          "url": "https://www.malaymail.com/news/singapore/2026/12/29/singapores-largest-private-healthcare-group-hit-by-data-breach-four-hospital-websites-down/248852",
+          "checked": "2026-12-29"
+        },
+        {
+          "publisher": "AsiaOne",
+          "type": "news",
+          "url": "https://www.asiaone.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospitals-cyber-breach",
+          "checked": "2026-12-29"
+        },
+        {
+          "publisher": "Mothership",
+          "type": "news",
+          "url": "https://mothership.sg/2026/12/ihh-healthcare-cyberbreach/",
+          "checked": "2026-12-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "note": "First made public."
+        }
+      ],
+      "location": {
+        "address": "1 HarbourFront Place",
+        "lat": 1.26471,
+        "lon": 103.81921,
+        "approximate": false
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
+    },
+    {
+      "id": "SG-2026-063",
+      "slug": "advancer-global-2026",
+      "organisation": "Advancer Global",
+      "sector": "Facilities services",
+      "category": "breach",
+      "summary": "An unidentified party accessed the company’s resource planning, facilities management and time tracking systems, which held personal data of employees and customers. The company reported no significant impact on business operations.",
+      "dates": {
+        "incident": null,
+        "incident_end": null,
+        "detected": "2026-12-26",
+        "disclosed": "2026-12-29",
+        "updated": null
+      },
+      "affected": {
+        "count": 8000,
+        "qualifier": "about",
+        "unit": "people"
+      },
+      "data_types": [
+        "Names",
+        "Personal identification",
+        "Contact details",
+        "Bank information"
+      ],
+      "supplier": null,
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "Reuters (via WTBX)",
+          "type": "news",
+          "url": "https://wtbx.com/2026/12/29/singapore-pools-advancer-global-join-growing-list-of-cyberattack-targets-in-city-state/",
+          "checked": "2026-12-29"
+        },
+        {
+          "publisher": "TipRanks",
+          "type": "news",
+          "url": "https://www.tipranks.com/news/company-announcements/advancer-global-reports-cybersecurity-incident-affecting-approximately-8000-individuals",
+          "checked": "2026-12-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "note": "First made public."
+        }
+      ],
+      "location": {
+        "address": "135 Jurong Gateway Road",
+        "lat": 1.33386,
+        "lon": 103.74001,
         "approximate": false
       },
       "cause": "not_disclosed",
