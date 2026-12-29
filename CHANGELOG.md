@@ -4,6 +4,7 @@ Every change to the incident data, newest first. Times are Singapore time.
 
 ## 2026-12-29
 
+- SG-2026-061 Singapore Pools: added as a confirmed breach affecting about 494,000 people. The company detected it on 26 December and announced it on 29 December ([The Straits Times via Yahoo News](https://sg.news.yahoo.com/singapore-pools-becomes-latest-victim-103000959.html)). The confirmed total goes from 52 to 53.
 - SG-2026-060 Endowus: added as a confirmed breach. Files were downloaded on 24 December using a vendor’s access, and clients were told on 29 December ([AsiaOne](https://www.asiaone.com/singapore/endowus-clients-personal-info-exposed-nightfall-security-incident)). The number affected was not stated. No map location, because the office address could not be confirmed. The confirmed total goes from 51 to 52.
 - SG-2026-057 Mount Alvernia Hospital: number affected changed from unknown to about 12,300 patient records that may have been accessed. Added the data types, the date it was detected (24 December) and a new summary, following the hospital’s 28 December statement ([Malay Mail](https://www.malaymail.com/news/singapore/2026/12/29/names-phone-numbers-and-birth-dates-12300-patients-potentially-affected-by-singapore-hospital-data-breach/248822), [MustShareNews](https://mustsharenews.com/mount-alvernia-data-breach/)).
 

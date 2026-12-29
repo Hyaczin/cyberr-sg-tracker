@@ -3056,6 +3056,60 @@
       "location": null,
       "cause": "stolen_access",
       "cause_note": "An unauthorised party used a vendor’s access to download files."
+    },
+    {
+      "id": "SG-2026-061",
+      "slug": "singapore-pools-2026",
+      "organisation": "Singapore Pools",
+      "sector": "Lottery and betting",
+      "category": "breach",
+      "summary": "A system used to verify customers’ identities was accessed, along with about 500 supporting documents. It covers customers verified at branches or by video call, not through Singpass. The company found no evidence that betting accounts, passwords or balances were compromised.",
+      "dates": {
+        "incident": null,
+        "incident_end": null,
+        "detected": "2026-12-26",
+        "disclosed": "2026-12-29",
+        "updated": null
+      },
+      "affected": {
+        "count": 494000,
+        "qualifier": "about",
+        "unit": "people"
+      },
+      "data_types": [
+        "Names",
+        "ID numbers",
+        "Addresses",
+        "Dates of birth",
+        "Nationalities",
+        "Verification documents"
+      ],
+      "supplier": null,
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "The Straits Times (via Yahoo News)",
+          "type": "news",
+          "url": "https://sg.news.yahoo.com/singapore-pools-becomes-latest-victim-103000959.html",
+          "checked": "2026-12-29"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "note": "First made public."
+        }
+      ],
+      "location": {
+        "address": "210 Middle Road",
+        "lat": 1.30111,
+        "lon": 103.85113,
+        "approximate": false
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     }
   ],
   "national_alerts": [
