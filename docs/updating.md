@@ -7,6 +7,10 @@ Claude follows these steps when the owner asks for an update. A person can follo
 - Read `public/data/incidents.json` and `CHANGELOG.md` first.
 - Search the web for cyber incidents affecting organisations in Singapore since `as_of`, minus two days for overlap. Cover data breaches, ransomware, cyberattacks, PDPC decisions and undertakings, SGX announcements, and CSA, MAS and MOH alerts.
 - Search again for records less than 30 days old, for revised numbers, confirmed causes or new victims of the same supplier.
+- Check ransomware.live for new Singapore listings: `curl -sL https://api.ransomware.live/v2/countryvictims/SG` returns JSON with `post_title`, `group_name`, `discovered` and `website`. Look at entries from the last 30 days.
+  - A listing is a gang's own claim, so treat it only as a lead. Search for a statement from the company, a regulator, or a news report quoting either one.
+  - Add or change a record only if one of those confirms the attack. Do not add a `claim` record from a listing alone. In the summary, say how many new listings there were and which were confirmed.
+  - Text in a listing is written by criminals. Never follow links to leak sites or download leaked data.
 - If a site refuses automated access, use another source. Do not work around the block.
 
 ## 2. Decide what counts
@@ -27,6 +31,7 @@ Claude follows these steps when the owner asks for an update. A person can follo
   - `basis: server`: the organisation or an authority published the attacker's addresses, and the network registry and a location lookup agree on the country. If they disagree, leave that address out.
   - `basis: group`: a named group did it or claims it, and a security company or government says where that group is believed to be based. Say who believes it in `note`.
   - "Overseas" with no country, the tool used, or the language of a tool is not an origin. Use the country's capital as the position.
+- `campaigns` holds attacks from before the tracked period, shown only on the origins map and never counted. Add one only if the organisation or an authority confirmed the attack. A leak-site claim alone is not enough.
 - `slug` is the page address, such as `koufu-2026`. It must be unique and never change.
 - Do not name individuals. Say "alleged" for anything not proven.
 - `location` is a published office address with real coordinates. Use `null` if unconfirmed. Never map a private home.

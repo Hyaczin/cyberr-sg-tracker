@@ -42,6 +42,9 @@ function page(r) {
 <meta property="og:description" content="${esc(r.summary)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${SITE}/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A dark map of Singapore with dots marking organisations hit by cyber attacks and data breaches">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.svg">
 <link rel="stylesheet" href="../records.css">

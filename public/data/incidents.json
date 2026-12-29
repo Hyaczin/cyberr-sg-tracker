@@ -465,7 +465,31 @@
         "approximate": false
       },
       "cause": "not_disclosed",
-      "cause_note": null
+      "cause_note": null,
+      "origin": {
+        "basis": "group",
+        "actor": "The Gentlemen",
+        "places": [
+          {
+            "country": "Russia",
+            "lat": 55.7558,
+            "lon": 37.6173
+          }
+        ],
+        "note": "The Gentlemen group says it attacked the company. The company confirmed a cyberattack but named no one. Krebs on Security traced the group’s administrator to Russia.",
+        "sources": [
+          {
+            "publisher": "Krebs on Security",
+            "url": "https://krebsonsecurity.com/2026/06/who-runs-the-ransomware-group-the-gentlemen/",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "Ransomware.live",
+            "url": "https://www.ransomware.live/search?q=charles",
+            "checked": "2026-12-29"
+          }
+        ]
+      }
     },
     {
       "id": "SG-2026-010",
@@ -3376,6 +3400,88 @@
   ],
   "campaigns": [
     {
+      "slug": "belfor-asia",
+      "target": "BELFOR Asia",
+      "short": "BELFOR Asia",
+      "date": "2026-04-19",
+      "kind": "Cyberattack",
+      "summary": "The company confirmed a cyberattack on its Asian business and said data was stolen.",
+      "location": {
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "origin": {
+        "basis": "group",
+        "actor": "INC Ransom",
+        "places": [
+          {
+            "country": "Russia",
+            "lat": 55.7558,
+            "lon": 37.6173
+          }
+        ],
+        "note": "The INC Ransom group says it did this. BELFOR has not named the attacker. A security profile lists the group as believed to be linked to Russia.",
+        "sources": [
+          {
+            "publisher": "BELFOR",
+            "url": "https://www.belfor.com/sg/en/resources/important-information-following-a-cyberattack-at-belfor-asia/",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "DeXpose",
+            "url": "https://www.dexpose.io/incransom-strikes-belfor-asia-with-major-ransomware-attack/",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "Paubox",
+            "url": "https://www.paubox.com/blog/ransomware-group-profile-inc-ransom",
+            "checked": "2026-12-29"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lht-holdings",
+      "target": "LHT Holdings",
+      "short": "LHT Holdings",
+      "date": "2026-03-04",
+      "kind": "Ransomware attack",
+      "summary": "The company told the stock exchange that attackers encrypted some of its systems. It found no evidence that personal data was taken.",
+      "location": {
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "origin": {
+        "basis": "group",
+        "actor": "INC Ransom",
+        "places": [
+          {
+            "country": "Russia",
+            "lat": 55.7558,
+            "lon": 37.6173
+          }
+        ],
+        "note": "The INC Ransom group says it did this. LHT has not named the attacker. A security profile lists the group as believed to be linked to Russia.",
+        "sources": [
+          {
+            "publisher": "LHT Holdings",
+            "url": "https://www.lht.com.sg/wp-content/uploads/2026/08/20260304-cybersecurity-Incident.pdf",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "Ransomware.live",
+            "url": "https://www.ransomware.live/id/TEhUIEhvbGRpbmdzIExpbWl0ZWRAaW5jcmFuc29t",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "Paubox",
+            "url": "https://www.paubox.com/blog/ransomware-group-profile-inc-ransom",
+            "checked": "2026-12-29"
+          }
+        ]
+      }
+    },
+    {
       "slug": "unc3886-telcos",
       "target": "M1, SIMBA, Singtel and StarHub",
       "short": "Four telcos",
@@ -3405,6 +3511,130 @@
           {
             "publisher": "Google Mandiant",
             "url": "https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-targets-juniper-routers",
+            "checked": "2026-12-29"
+          }
+        ]
+      },
+      "kind": "Spying operation"
+    },
+    {
+      "slug": "toppan-next-tech",
+      "target": "Toppan Next Tech",
+      "short": "Toppan Next Tech",
+      "date": "2025-04-07",
+      "kind": "Ransomware attack",
+      "summary": "Ransomware hit this printing supplier, exposing statements of DBS and Bank of China customers.",
+      "location": {
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "origin": {
+        "basis": "group",
+        "actor": "Akira",
+        "places": [
+          {
+            "country": "Russia",
+            "lat": 55.7558,
+            "lon": 37.6173
+          }
+        ],
+        "note": "Ransomnews links this attack to the Akira group. Europol officials say its key operators are likely based in Russia.",
+        "sources": [
+          {
+            "publisher": "Reuters via Insurance Journal",
+            "url": "https://www.insurancejournal.com/news/international/2025/04/08/819007.htm",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "Cybersecurity Dive, citing Europol",
+            "url": "https://www.cybersecuritydive.com/news/akira-ransomware-disruption/877323/",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "Ransomnews",
+            "url": "https://ransomnews.com/ransomware-attacks/singapore/",
+            "checked": "2026-12-29"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "kulicke-soffa",
+      "target": "Kulicke and Soffa",
+      "short": "Kulicke and Soffa",
+      "date": "2024-05-28",
+      "kind": "Cyberattack",
+      "summary": "The chip equipment maker told US regulators that someone tried to break into its network and servers. It had no reason to believe data was taken.",
+      "location": {
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "origin": {
+        "basis": "group",
+        "actor": "LockBit",
+        "places": [
+          {
+            "country": "Russia",
+            "lat": 55.7558,
+            "lon": 37.6173
+          }
+        ],
+        "note": "Ransomnews links this attack to LockBit. The company has not named the attacker. The US Treasury calls LockBit a Russia-based group.",
+        "sources": [
+          {
+            "publisher": "US Treasury",
+            "url": "https://home.treasury.gov/news/press-releases/jy2114",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "Company filing",
+            "url": "https://www.sec.gov/Archives/edgar/data/56978/000005697824000073/klic-20240528.htm",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "Ransomnews",
+            "url": "https://ransomnews.com/ransomware-attacks/singapore/",
+            "checked": "2026-12-29"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "shook-lin-bok",
+      "target": "Shook Lin & Bok",
+      "short": "Shook Lin & Bok",
+      "date": "2024-04-09",
+      "kind": "Cyberattack",
+      "summary": "The law firm confirmed a cyber incident and reported it to the police, CSA and PDPC.",
+      "location": {
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "origin": {
+        "basis": "group",
+        "actor": "Akira",
+        "places": [
+          {
+            "country": "Russia",
+            "lat": 55.7558,
+            "lon": 37.6173
+          }
+        ],
+        "note": "News reports link this attack to the Akira group. Europol officials say its key operators are likely based in Russia.",
+        "sources": [
+          {
+            "publisher": "Cybersecurity Dive, citing Europol",
+            "url": "https://www.cybersecuritydive.com/news/akira-ransomware-disruption/877323/",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "Malay Mail",
+            "url": "https://www.malaymail.com/news/singapore/2026/12/15/singapore-joins-global-operation-against-akira-ransomware-that-hit-12000-organisations-servers-seized/247283",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "AsiaOne",
+            "url": "https://www.asiaone.com/singapore/law-firm-shook-lin-bok-allegedly-paid-189m-bitcoin-ransom-over-cyber-attack",
             "checked": "2026-12-29"
           }
         ]

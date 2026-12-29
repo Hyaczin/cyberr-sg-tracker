@@ -24,10 +24,10 @@ function route(a, b, bend) {
 const db = await load();
 const sources = [
   ...db.incidents.filter(r => r.origin && r.location).map(r => ({ key: r.id, name: short(r.organisation), date: r.dates.disclosed, kind: counted(r) ? CAT[r.category] : r.category === 'claim' ? CAT.claim : `${CAT[r.category]}, needs review`, to: r.location, origin: r.origin, summary: r.summary, page: `incident/${r.slug}.html` })),
-  ...(db.campaigns ?? []).map(c => ({ key: c.slug, name: c.short, date: c.date, kind: 'Spying operation, not counted', to: c.location, origin: c.origin, summary: `${c.target}. ${c.summary}` })),
-].sort((a, b) => (a.origin.basis === 'server' ? 0 : 1) - (b.origin.basis === 'server' ? 0 : 1) || b.date.localeCompare(a.date));
+  ...(db.campaigns ?? []).map(c => ({ key: c.slug, name: c.short, date: c.date, early: true, kind: `${c.kind}, not counted`, to: c.location, origin: c.origin, summary: `${c.target}. ${c.summary}` })),
+].sort((a, b) => Boolean(a.early) - Boolean(b.early) || (a.origin.basis === 'server' ? 0 : 1) - (b.origin.basis === 'server' ? 0 : 1) || b.date.localeCompare(a.date));
 const fromCountry = Map.groupBy(sources.flatMap(s => s.origin.places.map(p => ({ s, p }))), x => x.p.country);
-const flights = [...fromCountry.values()].flatMap(xs => xs.map(({ s, p }, i) => ({ s, p, path: route(p, s.to, (i - (xs.length - 1) / 2) * 7) })));
+const flights = [...fromCountry.values()].flatMap(xs => xs.map(({ s, p }, i) => ({ s, p, path: route(p, s.to, (i - (xs.length - 1) / 2) * Math.min(7, 36 / xs.length)) })));
 
 let map, picked = null, playing = !calm, clock = 0.55 * LAP, last = null;
 const fc = features => ({ type: 'FeatureCollection', features });
@@ -100,10 +100,12 @@ function pick(key) {
   map?.fitBounds(picked ? box : VIEW, { padding: picked ? { top: 50, left: 50, right: 50, bottom: 95 } : 12, animate: !calm });
 }
 
+let early = false;
 for (const s of sources) {
+  if (s.early && !early) { early = true; $('flights').append(el('h3', { textContent: 'Before July 2026' })); }
   const o = s.origin, b = el('button', { type: 'button', className: `flight ${o.basis}` },
     el('strong', { textContent: `${o.places.map(p => p.country).join(' and ')} → ${s.name}` }),
-    el('small', { textContent: `${o.basis === 'server' ? 'Attacker’s servers' : `Suspected base of ${o.actor}`} · ${fmt(s.date)}` }), el('small', { textContent: s.kind }));
+    el('small', { textContent: `${o.basis === 'server' ? 'Attacker’s servers' : `Suspected base of ${o.actor}`} · ${s.early ? fmt(s.date, { month: 'short', year: 'numeric' }) : fmt(s.date)}` }), el('small', { textContent: s.kind }));
   b.dataset.key = s.key; b.setAttribute('aria-expanded', 'false'); b.addEventListener('click', () => pick(s.key));
   const src = el('p', {}, 'Sources: '); o.sources.forEach((x, i) => src.append(i ? ', ' : '', link(x)));
   $('flights').append(el('div', { className: 'leg' }, b, el('div', { className: 'more', hidden: true }, el('p', { textContent: o.note }), el('p', { textContent: s.summary }), src,

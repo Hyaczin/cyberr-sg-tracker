@@ -60,7 +60,7 @@ for (const r of db.incidents) {
 }
 for (const c of db.campaigns ?? []) {
   const bad = m => errors.push(`campaign ${c.slug}: ${m}`);
-  if (!c.slug || !c.target || !c.short || !c.summary || !isDate(c.date) || !c.location || !c.origin) bad('missing a field'); else checkOrigin(c.origin, bad);
+  if (!c.slug || !c.target || !c.short || !c.kind || !c.summary || !isDate(c.date) || !c.location || !c.origin) bad('missing a field'); else checkOrigin(c.origin, bad);
 }
 for (const a of db.national_alerts) if (!isDate(a.date) || !isUrl(a.url) || !a.title) errors.push(`bad national alert ${a.title}`);
 
