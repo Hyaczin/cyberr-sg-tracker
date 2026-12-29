@@ -28,7 +28,7 @@ Then open http://localhost:8080. Opening `index.html` directly will not work, be
 
 ## Updates
 
-The data is updated by hand with help from Claude, following [docs/updating.md](docs/updating.md). Updates pushed to a `claude/` branch must pass `scripts/guard.mjs` and `scripts/validate.mjs` before they are published. Every change is logged in [CHANGELOG.md](CHANGELOG.md).
+A scheduled Claude task updates the data every day at 9am Singapore time, following [docs/updating.md](docs/updating.md). Nobody reviews an update before it is published. On days with nothing new to confirm, nothing changes. Updates can also be made by hand. Updates pushed to a `claude/` branch must pass `scripts/guard.mjs` and `scripts/validate.mjs` before they are published. Every change is logged in [CHANGELOG.md](CHANGELOG.md).
 
 ## Credits
 
