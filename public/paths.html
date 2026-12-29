@@ -14,6 +14,7 @@
 <meta property="og:image" content="https://breachmap.hyaczin.com/preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="records.css">
 <link rel="stylesheet" href="paths.css">
 </head>
@@ -21,10 +22,20 @@
 <header>
   <nav><a href="index.html">Map</a> <a href="check.html">Was I affected?</a> <a href="paths.html" aria-current="page">Attack paths</a> <a href="lessons.html">For businesses</a> <a href="records.html">Records</a></nav>
   <h1>Attack paths</h1>
-  <p class="lead">How attackers got in, and which supplier they came through, where that has been made public.</p>
+  <p class="lead">Where attacks on Singapore came from, and how attackers got in, where that has been made public.</p>
 </header>
 <main class="paths">
   <p id="problem" class="note-line" hidden>The paths could not be loaded. Refresh the page to try again.</p>
+  <section id="origins" class="box" hidden>
+    <h2>Where attacks may have come from</h2>
+    <p class="key"><span class="k server">Server the attacker used</span><span class="k group">Suspected base of the group</span></p>
+    <div id="radar">
+      <div id="world" role="region" aria-label="Map of possible attack origins"></div>
+      <div id="flights"></div>
+    </div>
+    <div class="bar"><button type="button" id="motion">Pause</button><button type="button" id="all">Show all</button></div>
+    <p class="note" id="n-origin"></p>
+  </section>
   <section id="view" class="box" hidden>
     <h2><b id="n-known"></b> confirmed incidents have a known method or supplier</h2>
     <div class="bar"><p id="trace" role="status"></p><button type="button" id="clear" hidden>Show all</button></div>
@@ -42,12 +53,14 @@
     <ul id="unknown-list"></ul>
   </section>
   <section class="about">
-    <h2>Why attackers’ locations aren’t shown</h2>
-    <p>Organisations and regulators rarely say where an attack came from. Attackers also route their traffic through computers in other countries, so a traced location can point to the wrong place.</p>
+    <h2>How sure is this?</h2>
+    <p>A line is a lead, not proof. Attackers rent or hijack computers in other countries, so a server’s country may not be the attacker’s. A group’s base is what security researchers believe, and its members can be anywhere. No line means a government was involved.</p>
+    <p>Only the country is known, so lines start at its capital. They end at the organisation’s office, not where the attack happened.</p>
     <p>A supplier in a path is not necessarily at fault. It means the organisation or a public report said the incident involved that supplier.</p>
     <p>Independent project, not affiliated with CSA or any government agency. <a href="mailto:hello@hyaczin.com?subject=Mistake%20on%20SG%20Breach%20Map">Report a mistake</a></p>
   </section>
 </main>
 <script type="module" src="paths.js"></script>
+<script type="module" src="origins.js"></script>
 </body>
 </html>

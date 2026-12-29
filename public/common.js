@@ -19,6 +19,7 @@ export function detail(r) {
     ['Data involved', r.data_types.join(', ')],
     ['How', r.cause && (r.cause_note ?? CAUSE[r.cause])],
     ['Supplier', r.supplier],
+    ['Possible origin', r.origin?.note],
     ['Office', r.location ? r.location.address + (r.location.approximate ? ' (approximate position)' : '') : 'No confirmed address, so not on the map'],
     ['Needs review', r.review_note],
   ].filter(f => f[1]);

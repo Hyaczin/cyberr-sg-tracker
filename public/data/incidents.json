@@ -97,7 +97,26 @@
         "approximate": false
       },
       "cause": null,
-      "cause_note": null
+      "cause_note": null,
+      "origin": {
+        "basis": "group",
+        "actor": "INC Ransom",
+        "places": [
+          {
+            "country": "Russia",
+            "lat": 55.7558,
+            "lon": 37.6173
+          }
+        ],
+        "note": "The INC Ransom group says it attacked the company, which has not confirmed it. A security profile lists the group as believed to be linked to Russia.",
+        "sources": [
+          {
+            "publisher": "Paubox",
+            "url": "https://www.paubox.com/blog/ransomware-group-profile-inc-ransom",
+            "checked": "2026-12-29"
+          }
+        ]
+      }
     },
     {
       "id": "SG-2026-003",
@@ -645,7 +664,31 @@
         "approximate": false
       },
       "cause": null,
-      "cause_note": null
+      "cause_note": null,
+      "origin": {
+        "basis": "group",
+        "actor": "n0n",
+        "places": [
+          {
+            "country": "Russia",
+            "lat": 55.7558,
+            "lon": 37.6173
+          }
+        ],
+        "note": "The n0n group says it attacked the company, which has not confirmed it. Bitdefender says n0n is believed to be based in Russia.",
+        "sources": [
+          {
+            "publisher": "Bitdefender",
+            "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/n0n-extortion-leaks-data-jpmorgan-chase-visa-mastercard",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "The Waterways Journal",
+            "url": "https://www.waterwaysjournal.net/2026/10/23/cyber-extortion-group-targets-38-maritime-organizations/",
+            "checked": "2026-12-29"
+          }
+        ]
+      }
     },
     {
       "id": "SG-2026-014",
@@ -1396,7 +1439,31 @@
         "approximate": false
       },
       "cause": "not_disclosed",
-      "cause_note": null
+      "cause_note": null,
+      "origin": {
+        "basis": "group",
+        "actor": "n0n",
+        "places": [
+          {
+            "country": "Russia",
+            "lat": 55.7558,
+            "lon": 37.6173
+          }
+        ],
+        "note": "The n0n group published the data. Bitdefender says n0n is believed to be based in Russia. Visa has not said who was behind the attack.",
+        "sources": [
+          {
+            "publisher": "Bitdefender",
+            "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/n0n-extortion-leaks-data-jpmorgan-chase-visa-mastercard",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "BreachNews",
+            "url": "https://breachnews.com/breaches/visa-jpmorgan-chase-n0n-extortion-claims/",
+            "checked": "2026-12-29"
+          }
+        ]
+      }
     },
     {
       "id": "SG-2026-028",
@@ -2189,7 +2256,41 @@
         "approximate": false
       },
       "cause": "flaw",
-      "cause_note": "A login setting let anyone sign up to an internal portal."
+      "cause_note": "A login setting let anyone sign up to an internal portal.",
+      "origin": {
+        "basis": "server",
+        "actor": null,
+        "places": [
+          {
+            "country": "France",
+            "lat": 48.8566,
+            "lon": 2.3522
+          },
+          {
+            "country": "Taiwan",
+            "lat": 25.033,
+            "lon": 121.5654
+          }
+        ],
+        "note": "After being blocked, the attacker came back through servers in France and Taiwan and got no more data. The first address, used to read the records, is left out because lookups disagree on whether it is in Japan or Singapore.",
+        "sources": [
+          {
+            "publisher": "Open Government Products",
+            "url": "https://opengovsg.substack.com/p/parkingsg-security-incident-how-did",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "RIPEstat (France address)",
+            "url": "https://stat.ripe.net/37.187.109.70",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "RIPEstat (Taiwan address)",
+            "url": "https://stat.ripe.net/210.176.45.229",
+            "checked": "2026-12-29"
+          }
+        ]
+      }
     },
     {
       "id": "SG-2026-043",
@@ -3143,6 +3244,43 @@
       "issuer": "SPF and CSA",
       "title": "Joint advisory on attacks using AI tools such as ARTEX",
       "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-021/"
+    }
+  ],
+  "campaigns": [
+    {
+      "slug": "unc3886-telcos",
+      "target": "M1, SIMBA, Singtel and StarHub",
+      "short": "Four telcos",
+      "date": "2026-02-09",
+      "summary": "All four major telcos were targeted in a long-running spying operation. CSA found no evidence that customer records were taken. This is separate from the M1 and SIMBA customer data breaches later in 2026.",
+      "location": {
+        "lat": 1.3521,
+        "lon": 103.8198
+      },
+      "origin": {
+        "basis": "group",
+        "actor": "UNC3886",
+        "places": [
+          {
+            "country": "China",
+            "lat": 39.9042,
+            "lon": 116.4074
+          }
+        ],
+        "note": "CSA named the group UNC3886 but no country. Google’s Mandiant links the group to China.",
+        "sources": [
+          {
+            "publisher": "CSA",
+            "url": "https://www.csa.gov.sg/news-events/press-releases/largest-multi-agency-cyber-operation-mounted-to-counter-threat-posed-by-advanced-persistent-threat--apt--actor-unc3886-to-singapore-s-telecommunications-sector/",
+            "checked": "2026-12-29"
+          },
+          {
+            "publisher": "Google Mandiant",
+            "url": "https://cloud.google.com/blog/topics/threat-intelligence/china-nexus-espionage-targets-juniper-routers",
+            "checked": "2026-12-29"
+          }
+        ]
+      }
     }
   ]
 }

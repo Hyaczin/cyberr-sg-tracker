@@ -40,3 +40,22 @@ th{color:var(--ink2);font-weight:500;border-top:0}
 #unknown-list li{break-inside:avoid;padding:3px 0}
 @media(max-width:760px){#diagram,.bar,#as-table summary{display:none}#as-table{border:0;margin:0}.box{padding:16px}#unknown-list{columns:2}}
 @media(prefers-reduced-motion:reduce){.stop,#lines path{transition:none}}
+.paths{--server:#257de0;--group:#f47230}
+@media(prefers-color-scheme:dark){.paths{--server:#338ced;--group:#e76624}}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 12px;font-size:14px;color:var(--ink2)}
+.k::before{content:"";display:inline-block;width:24px;margin-right:8px;vertical-align:middle;border-top:3px solid var(--server)}
+.k.group::before{border-top:3px dashed var(--group)}
+#radar{display:grid;grid-template-columns:minmax(0,1fr) 300px;height:520px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+#world{background:#101112;min-height:0}
+#world .fallback{color:#efefef;padding:20px;margin:0}
+#flights{overflow-y:auto;border-left:1px solid var(--line)}
+.flight{display:block;width:100%;font:inherit;font-size:14px;line-height:1.4;text-align:left;color:var(--ink);background:none;border:0;border-left:4px solid var(--server);padding:11px 14px;cursor:pointer}
+.flight.group{border-left-color:var(--group)}
+.leg+.leg{border-top:1px solid var(--line)}
+.flight strong,.flight small{display:block}.flight small{color:var(--ink2);font-size:13px}
+.flight:hover,.flight[aria-expanded=true]{background:var(--bg)}
+.flight:focus-visible{outline:2px solid var(--series);outline-offset:-2px}
+.more{padding:2px 14px 12px 18px;font-size:14px;background:var(--bg)}.more p{margin:0 0 8px}
+#origins .bar{margin:12px 0 4px}#origins .note{margin:0}
+@media(max-width:760px){#radar{grid-template-columns:minmax(0,1fr);height:auto}#world{height:340px}#flights{border-left:0;border-top:1px solid var(--line)}#origins .bar{display:flex}}
+#world summary{display:block;padding:0}#world summary::before,#world summary::marker{content:none}#world .maplibregl-ctrl-attrib{font-size:12px;color:#191919}#world .maplibregl-ctrl-attrib a{color:#191919}

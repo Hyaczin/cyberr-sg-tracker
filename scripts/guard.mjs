@@ -31,12 +31,13 @@ for (const r of after.incidents) {
   if (!o) continue;
   if (ownerAsked) continue;
   if (o.affected && !r.affected) bad('a known number was removed');
+  if (o.origin && !r.origin) bad('a known origin was removed');
   if (o.location && !r.location) bad('a known location was removed');
   if (r.slug !== o.slug) bad('the page address was changed');
   if (r.sources.length < o.sources.length) bad('a source was removed');
   if (r.history.length < o.history.length) bad('update history was removed');
 }
-const strip = d => JSON.stringify({ i: d.incidents, a: d.national_alerts });
+const strip = d => JSON.stringify({ i: d.incidents, a: d.national_alerts, c: d.campaigns });
 if (strip(before) !== strip(after) && !files.includes(LOG)) errors.push(`records changed without an entry in ${LOG}`);
 if (after.national_alerts.length < before.national_alerts.length && !ownerAsked) errors.push('a national alert was removed');
 

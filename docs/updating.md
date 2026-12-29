@@ -23,6 +23,10 @@ Claude follows these steps when the owner asks for an update. A person can follo
 - Unknown dates and numbers are `null`. Never replace a known value with `null`.
 - `disclosed` is the day it was first made public. IDs are `SG-<year disclosed>-<next number>` and never change.
 - `cause` is `flaw`, `stolen_access`, `ransomware` or `human_error`, with a short `cause_note`, only when the organisation or a regulator said so. Otherwise use `not_disclosed`. Use `null` for claims and court cases.
+- `origin` says where an attack came from. Leave it out unless a source you opened supports it. Most records will not have one.
+  - `basis: server`: the organisation or an authority published the attacker's addresses, and the network registry and a location lookup agree on the country. If they disagree, leave that address out.
+  - `basis: group`: a named group did it or claims it, and a security company or government says where that group is believed to be based. Say who believes it in `note`.
+  - "Overseas" with no country, the tool used, or the language of a tool is not an origin. Use the country's capital as the position.
 - `slug` is the page address, such as `koufu-2026`. It must be unique and never change.
 - Do not name individuals. Say "alleged" for anything not proven.
 - `location` is a published office address with real coordinates. Use `null` if unconfirmed. Never map a private home.

@@ -11,6 +11,15 @@ const isDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d)
 const isUrl = u => { try { return new URL(u).protocol === 'https:'; } catch { return false; } };
 const ids = new Set(), names = new Set();
 
+// Where an attack came from. Optional: leave it out unless a source that was opened says so.
+const checkOrigin = (o, bad) => {
+  if (!['server', 'group'].includes(o.basis)) bad('origin basis must be server or group');
+  if (o.basis === 'group' && !o.actor) bad('a group origin must name the group');
+  if (!o.note?.trim()) bad('origin needs a note');
+  if (!o.places?.length || o.places.some(p => !p.country || !(Math.abs(p.lat) <= 90) || !(Math.abs(p.lon) <= 180))) bad('origin needs places with a country and coordinates');
+  if (!o.sources?.length || o.sources.some(s => !isUrl(s.url) || !s.publisher || !s.checked)) bad('every origin source must be a checked link');
+};
+
 if (!isDate(db.as_of)) errors.push('as_of is not a date');
 for (const r of db.incidents) {
   const bad = m => errors.push(`${r.id ?? '?'} ${r.organisation ?? '?'}: ${m}`);
@@ -41,12 +50,17 @@ for (const r of db.incidents) {
   const l = r.location;
   if (l === undefined) bad('location must be set, or null if unknown');
   if (l && (!l.address || !(l.lat > 1.15 && l.lat < 1.48) || !(l.lon > 103.6 && l.lon < 104.1))) bad('location is outside Singapore or has no address');
+  if (r.origin) checkOrigin(r.origin, bad);
   if (!r.sources?.length) bad('no sources');
   for (const s of r.sources ?? []) if (!isUrl(s.url) || !s.publisher) bad(`bad source ${s.url}`);
   if (!r.sources?.some(s => s.checked)) bad('no source has been checked');
   if (r.category === 'claim' && !r.needs_review) bad('claims must be marked needs_review');
   if (r.needs_review !== Boolean(r.review_note)) bad('needs_review and review_note disagree');
   for (const h of r.history ?? []) if (!isDate(h.date) || !h.note) bad('bad history entry');
+}
+for (const c of db.campaigns ?? []) {
+  const bad = m => errors.push(`campaign ${c.slug}: ${m}`);
+  if (!c.slug || !c.target || !c.short || !c.summary || !isDate(c.date) || !c.location || !c.origin) bad('missing a field'); else checkOrigin(c.origin, bad);
 }
 for (const a of db.national_alerts) if (!isDate(a.date) || !isUrl(a.url) || !a.title) errors.push(`bad national alert ${a.title}`);
 

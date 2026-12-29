@@ -22,6 +22,7 @@ function page(r) {
     ['Data involved', r.data_types.join(', ')],
     ['How', r.cause && (r.cause_note ?? CAUSE[r.cause])],
     ['Supplier', r.supplier],
+    ['Possible origin', r.origin?.note],
     ['Sector', r.sector],
     ['Needs review', r.review_note],
   ].filter(f => f[1]);
@@ -60,6 +61,7 @@ function page(r) {
   <ul>${r.history.map(h => `<li>${fmt(h.date)}: ${esc(h.note)}</li>`).join('')}</ul>
   <h2>Sources</h2>
   <ul>${r.sources.map(s => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.publisher)}</a>${s.checked ? `, checked ${fmt(s.checked)}` : ', not machine-checked'}</li>`).join('')}</ul>
+  ${r.origin ? `<h2>Sources for the possible origin</h2>\n  <ul>${r.origin.sources.map(s => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.publisher)}</a>, checked ${fmt(s.checked)}</li>`).join('')}</ul>` : ''}
   <p class="note-line">${r.location ? `<a href="../index.html#${r.id}">Show on the map</a> · ` : ''}<a href="${esc(mail)}">Report a mistake</a></p>
   <p class="note-line">Independent project, not affiliated with CSA or any government agency.</p>
 </main>
