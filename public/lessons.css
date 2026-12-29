@@ -63,7 +63,7 @@
 @media(max-width:760px){.done{margin:16px -18px -18px;padding:13px 18px}.ready{grid-template-columns:minmax(0,1fr);gap:24px;padding:18px}}
 @media print{
  :root{color-scheme:light;--bg:#fff;--surface:#fff;--ink:#191919;--ink2:#5e5e5e;--line:#dededc}.lessons{--c1:#257de0;--mute:#c4c4c1}
- body>header,.lessons>:not(#ready),.actions,.score .small{display:none}
+ .intro,.lessons>:not(#ready),.actions,.score .small{display:none}
  .ready{display:block;border:0;padding:0;margin:0}.plan{margin-top:26px}.plan li{padding-left:30px;position:relative;break-inside:avoid}
  .plan li:has(b):before{content:"";position:absolute;left:0;top:12px;width:15px;height:15px;border:1.5px solid var(--ink);border-radius:3px}
  .meter{max-width:320px}.meter i{print-color-adjust:exact;-webkit-print-color-adjust:exact}

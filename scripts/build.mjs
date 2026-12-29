@@ -45,13 +45,17 @@ function page(r) {
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.svg">
 <link rel="stylesheet" href="../records.css">
+<link rel="stylesheet" href="../site.css">
 </head>
 <body>
-<header>
-  <nav><a href="../index.html">Map</a> <a href="../check.html">Was I affected?</a> <a href="../paths.html">Attack paths</a> <a href="../lessons.html">For businesses</a> <a href="../records.html">Records</a></nav>
+<header class="site">
+  <a class="brand" href="../index.html"><img src="../icon.svg" alt="">SG Breach Map</a>
+  <nav aria-label="Main"><a href="../index.html">Map</a> <a href="../paths.html">Attack paths</a> <a href="../records.html">Records</a> <a href="../check.html">Was I affected?</a> <a href="../lessons.html">For businesses</a></nav>
+</header>
+<div class="intro">
   <h1>${esc(r.organisation)}</h1>
   <p class="lead">${esc(KIND[r.category][0].toUpperCase() + KIND[r.category].slice(1))}, made public ${fmt(d.disclosed)}</p>
-</header>
+</div>
 <main class="article">
   <p class="summary">${esc(r.summary)}</p>
   <dl>${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>

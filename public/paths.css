@@ -59,3 +59,4 @@ th{color:var(--ink2);font-weight:500;border-top:0}
 #origins .bar{margin:12px 0 4px}#origins .note{margin:0}
 @media(max-width:760px){#radar{grid-template-columns:minmax(0,1fr);height:auto}#world{height:340px}#flights{border-left:0;border-top:1px solid var(--line)}#origins .bar{display:flex}}
 #world summary{display:block;padding:0}#world summary::before,#world summary::marker{content:none}#world .maplibregl-ctrl-attrib{font-size:12px;color:#191919}#world .maplibregl-ctrl-attrib a{color:#191919}
+#origins .views{margin:0 0 14px}

@@ -16,18 +16,23 @@
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="records.css">
+<link rel="stylesheet" href="site.css">
 <link rel="stylesheet" href="paths.css">
 </head>
 <body>
-<header>
-  <nav><a href="index.html">Map</a> <a href="check.html">Was I affected?</a> <a href="paths.html" aria-current="page">Attack paths</a> <a href="lessons.html">For businesses</a> <a href="records.html">Records</a></nav>
+<header class="site">
+  <a class="brand" href="index.html"><img src="icon.svg" alt="">SG Breach Map</a>
+  <nav aria-label="Main"><a href="index.html">Map</a> <a href="paths.html" aria-current="page">Attack paths</a> <a href="records.html">Records</a> <a href="check.html">Was I affected?</a> <a href="lessons.html">For businesses</a></nav>
+</header>
+<div class="intro">
   <h1>Attack paths</h1>
   <p class="lead">Where attacks on Singapore came from, and how attackers got in, where that has been made public.</p>
-</header>
+</div>
 <main class="paths">
   <p id="problem" class="note-line" hidden>The paths could not be loaded. Refresh the page to try again.</p>
   <section id="origins" class="box" hidden>
     <h2>Where attacks may have come from</h2>
+    <div class="views" role="navigation" aria-label="Choose a map"><a href="index.html">In Singapore</a><a href="paths.html" aria-current="page">Attack origins</a></div>
     <p class="key"><span class="k server">Server the attacker used</span><span class="k group">Suspected base of the group</span></p>
     <div id="radar">
       <div id="world" role="region" aria-label="Map of possible attack origins"></div>

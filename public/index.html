@@ -16,11 +16,12 @@
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="vendor/maplibre-gl.css">
 <link rel="stylesheet" href="map.css">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<header>
-  <h1>SG Breach Map</h1>
-  <nav><a href="index.html" aria-current="page">Map</a> <a href="check.html">Was I affected?</a> <a href="paths.html">Attack paths</a> <a href="lessons.html">For businesses</a> <a href="records.html">Records</a></nav>
+<header class="site">
+  <h1><a class="brand" href="index.html"><img src="icon.svg" alt="">SG Breach Map</a></h1>
+  <nav aria-label="Main"><a href="index.html" aria-current="page">Map</a> <a href="paths.html">Attack paths</a> <a href="records.html">Records</a> <a href="check.html">Was I affected?</a> <a href="lessons.html">For businesses</a></nav>
   <dl id="readouts">
     <div><dt>Confirmed incidents</dt><dd id="r-total">–</dd></div>
     <div><dt>Last 30 days</dt><dd id="r-month">–</dd></div>
@@ -42,6 +43,7 @@
 </aside>
 <main>
   <div id="map"></div>
+  <div class="views" role="navigation" aria-label="Choose a map"><a href="index.html" aria-current="page">In Singapore</a><a href="paths.html">Attack origins</a></div>
   <p id="pin-note">Dots mark an organisation’s office, not where an attack happened.</p>
 </main>
 <section id="panel" aria-label="Incident feed"></section>
