@@ -47,7 +47,7 @@ function page(r) {
 </head>
 <body>
 <header>
-  <nav><a href="../index.html">Map</a> <a href="../check.html">Was I affected?</a> <a href="../lessons.html">For businesses</a> <a href="../records.html">Records</a></nav>
+  <nav><a href="../index.html">Map</a> <a href="../check.html">Was I affected?</a> <a href="../paths.html">Attack paths</a> <a href="../lessons.html">For businesses</a> <a href="../records.html">Records</a></nav>
   <h1>${esc(r.organisation)}</h1>
   <p class="lead">${esc(KIND[r.category][0].toUpperCase() + KIND[r.category].slice(1))}, made public ${fmt(d.disclosed)}</p>
 </header>
@@ -72,7 +72,7 @@ fs.rmSync('public/incident', { recursive: true, force: true });
 fs.mkdirSync('public/incident', { recursive: true });
 for (const r of db.incidents) fs.writeFileSync(`public/incident/${r.slug}.html`, page(r));
 const listed = db.incidents.filter(r => !r.needs_review && r.category !== 'claim' && r.category !== 'enforcement');
-const urls = [['', db.as_of], ['check.html', db.as_of], ['lessons.html', db.as_of], ['records.html', db.as_of],
+const urls = [['', db.as_of], ['check.html', db.as_of], ['paths.html', db.as_of], ['lessons.html', db.as_of], ['records.html', db.as_of],
   ...listed.map(r => [`incident/${r.slug}.html`, r.history.at(-1).date])];
 fs.writeFileSync('public/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `<url><loc>${SITE}/${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 console.log(`Built ${db.incidents.length} incident pages; ${listed.length} listed for search engines`);

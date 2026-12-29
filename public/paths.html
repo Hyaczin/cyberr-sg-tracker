@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attack paths | SG Breach Map</title>
+<meta name="description" content="How attackers got into organisations in Singapore: the method, the supplier involved and who was hit, from public sources.">
+<link rel="canonical" href="https://breachmap.hyaczin.com/paths.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SG Breach Map">
+<meta property="og:title" content="Attack paths: how breaches in Singapore happened">
+<meta property="og:description" content="The method, the supplier involved and who was hit, from public sources.">
+<meta property="og:url" content="https://breachmap.hyaczin.com/paths.html">
+<meta property="og:image" content="https://breachmap.hyaczin.com/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="records.css">
+<link rel="stylesheet" href="paths.css">
+</head>
+<body>
+<header>
+  <nav><a href="index.html">Map</a> <a href="check.html">Was I affected?</a> <a href="paths.html" aria-current="page">Attack paths</a> <a href="lessons.html">For businesses</a> <a href="records.html">Records</a></nav>
+  <h1>Attack paths</h1>
+  <p class="lead">How attackers got in, and which supplier they came through, where that has been made public.</p>
+</header>
+<main class="paths">
+  <p id="problem" class="note-line" hidden>The paths could not be loaded. Refresh the page to try again.</p>
+  <section id="view" class="box" hidden>
+    <h2><b id="n-known"></b> confirmed incidents have a known method or supplier</h2>
+    <div class="bar"><p id="trace" role="status"></p><button type="button" id="clear" hidden>Show all</button></div>
+    <div id="diagram">
+      <div class="heads"><span>Way in</span><span>Supplier involved</span><span>Organisation hit</span></div>
+      <div id="flow"><svg id="lines" aria-hidden="true"></svg></div>
+    </div>
+    <details id="as-table"><summary>View as a table</summary>
+      <table><thead><tr><th>Way in</th><th>Supplier involved</th><th>Organisation hit</th></tr></thead><tbody id="rows"></tbody></table>
+    </details>
+  </section>
+  <section id="unknown" class="box" hidden>
+    <h2><b id="n-unknown"></b> have no path to show</h2>
+    <p class="note">Neither the method nor a supplier has been made public.</p>
+    <ul id="unknown-list"></ul>
+  </section>
+  <section class="about">
+    <h2>Why attackers’ locations aren’t shown</h2>
+    <p>Organisations and regulators rarely say where an attack came from. Attackers also route their traffic through computers in other countries, so a traced location can point to the wrong place.</p>
+    <p>A supplier in a path is not necessarily at fault. It means the organisation or a public report said the incident involved that supplier.</p>
+    <p>Independent project, not affiliated with CSA or any government agency. <a href="mailto:hello@hyaczin.com?subject=Mistake%20on%20SG%20Breach%20Map">Report a mistake</a></p>
+  </section>
+</main>
+<script type="module" src="paths.js"></script>
+</body>
+</html>
