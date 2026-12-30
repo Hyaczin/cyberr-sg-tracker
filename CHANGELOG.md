@@ -2,6 +2,12 @@
 
 Every change to the incident data, newest first. Times are Singapore time.
 
+## 2026-12-30
+
+- SG-2026-065 Chainstack: added as a confirmed breach, made public on 3 November. A customer account database was accessed, and names, email addresses and password hashes may have been exposed. It was missed earlier and was found through a ransomware.live listing, then confirmed by [the company’s incident report](https://chainstack.com/security-incident-nov-2026/) and [The Block](https://www.theblock.co/news/ecosystems/2026-11-12-chainstack-security-breach-438509). The Singapore link is the company’s [registered office](https://chainstack.com/privacy/). The confirmed total goes from 55 to 56.
+- SG-2026-064 Action for AIDS Singapore: added as an unconfirmed claim, marked "needs review". The organisation says it received a ransom email and is investigating whether the claim is valid ([AsiaOne](https://www.asiaone.com/singapore/action-for-aids-ransom-demand-data-breach), [Mothership](https://mothership.sg/2026/12/action-for-aids-ransom-demand-personal-data/)). It is not counted.
+- SG-2026-047 MyRepublic: summary changed. It now says that, although the first notice said broadband customers without mobile lines were not affected, the company’s [FAQ](https://myrepublic.net/sg/data-breach-faq/) says affected broadband customers were to be emailed on 28 December. No number was added. No totals change.
+
 ## 2026-12-29
 
 - SG-2026-062 IHH Healthcare Singapore: added as a confirmed breach. Information sent through website contact and feedback forms was accessed. The number affected was not disclosed ([Malay Mail](https://www.malaymail.com/news/singapore/2026/12/29/singapores-largest-private-healthcare-group-hit-by-data-breach-four-hospital-websites-down/248852), [AsiaOne](https://www.asiaone.com/singapore/gleneagles-mount-elizabeth-parkway-east-hospitals-cyber-breach)). The confirmed total goes from 53 to 54.

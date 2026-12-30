@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "period": {
     "from": "2026-07-01"
   },
@@ -2504,13 +2504,13 @@
       "organisation": "MyRepublic",
       "sector": "Telecommunications",
       "category": "breach",
-      "summary": "Customer support systems were attacked, exposing past and present customers’ details. Fewer than 20 people had uploaded documents leaked.",
+      "summary": "Customer support systems were attacked, exposing past and present customers’ details. Fewer than 20 people had uploaded documents leaked. The company’s first notice said broadband customers without mobile lines were not affected, but its FAQ says affected broadband customers were to be emailed on 28 December.",
       "dates": {
         "incident": "2026-12-14",
         "incident_end": null,
         "detected": "2026-12-14",
         "disclosed": "2026-12-18",
-        "updated": null
+        "updated": "2026-12-30"
       },
       "affected": null,
       "data_types": [
@@ -2528,13 +2528,23 @@
           "publisher": "myrepublic",
           "type": "official",
           "url": "https://myrepublic.net/sg/disclosure-cybersecurity-attack-and-data-breach/",
-          "checked": "2026-12-28"
+          "checked": "2026-12-30"
+        },
+        {
+          "publisher": "MyRepublic FAQ",
+          "type": "official",
+          "url": "https://myrepublic.net/sg/data-breach-faq/",
+          "checked": "2026-12-30"
         }
       ],
       "history": [
         {
           "date": "2026-12-18",
           "note": "First made public."
+        },
+        {
+          "date": "2026-12-30",
+          "note": "Added that MyRepublic’s FAQ says affected broadband customers were to be emailed on 28 December. It gives no number."
         }
       ],
       "location": {
@@ -3363,6 +3373,115 @@
       },
       "cause": "not_disclosed",
       "cause_note": null
+    },
+    {
+      "id": "SG-2026-064",
+      "slug": "action-for-aids-singapore-2026",
+      "organisation": "Action for AIDS Singapore",
+      "sector": "Social services",
+      "category": "claim",
+      "summary": "The organisation said it received an anonymous email with a ransom demand, claiming data had possibly been taken from the registration system for its anonymous and mobile testing services. It said it was still investigating whether the claim is valid.",
+      "dates": {
+        "incident": null,
+        "incident_end": null,
+        "detected": null,
+        "disclosed": "2026-12-29",
+        "updated": null
+      },
+      "affected": null,
+      "data_types": [],
+      "supplier": null,
+      "supplier_incident_id": null,
+      "needs_review": true,
+      "review_note": "Only an anonymous sender says data was taken. The organisation has not confirmed it and is investigating.",
+      "sources": [
+        {
+          "publisher": "AsiaOne",
+          "type": "news",
+          "url": "https://www.asiaone.com/singapore/action-for-aids-ransom-demand-data-breach",
+          "checked": "2026-12-30"
+        },
+        {
+          "publisher": "Mothership",
+          "type": "news",
+          "url": "https://mothership.sg/2026/12/action-for-aids-ransom-demand-personal-data/",
+          "checked": "2026-12-30"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "note": "First made public."
+        }
+      ],
+      "location": {
+        "address": "9 Kelantan Lane",
+        "lat": 1.30639,
+        "lon": 103.85643,
+        "approximate": false
+      },
+      "cause": null,
+      "cause_note": null
+    },
+    {
+      "id": "SG-2026-065",
+      "slug": "chainstack-2026",
+      "organisation": "Chainstack",
+      "sector": "Technology",
+      "category": "breach",
+      "summary": "An attacker reached parts of the Singapore-registered blockchain infrastructure company’s systems and accessed a customer account database. Names, email addresses and password hashes may have been exposed. The company also asked customers to replace their node credentials as a precaution.",
+      "dates": {
+        "incident": "2026-10-26",
+        "incident_end": "2026-10-31",
+        "detected": "2026-10-31",
+        "disclosed": "2026-11-03",
+        "updated": null
+      },
+      "affected": null,
+      "data_types": [
+        "Organisation names",
+        "Names",
+        "Email addresses",
+        "Password hashes"
+      ],
+      "supplier": null,
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "Chainstack",
+          "type": "official",
+          "url": "https://chainstack.com/security-incident-nov-2026/",
+          "checked": "2026-12-30"
+        },
+        {
+          "publisher": "Chainstack privacy page",
+          "type": "official",
+          "url": "https://chainstack.com/privacy/",
+          "checked": "2026-12-30"
+        },
+        {
+          "publisher": "The Block",
+          "type": "news",
+          "url": "https://www.theblock.co/news/ecosystems/2026-11-12-chainstack-security-breach-438509",
+          "checked": "2026-12-30"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-11-03",
+          "note": "First made public."
+        }
+      ],
+      "location": {
+        "address": "Suntec Tower 3, 8 Temasek Boulevard",
+        "lat": 1.29523,
+        "lon": 103.8596,
+        "approximate": false
+      },
+      "cause": "flaw",
+      "cause_note": "A test tool was open to the internet with its default administrator login unchanged."
     }
   ],
   "national_alerts": [
