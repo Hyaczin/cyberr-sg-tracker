@@ -2,6 +2,14 @@
 
 Every change to the incident data, newest first. Times are Singapore time.
 
+## 2026-12-31
+
+- SG-2026-066 Singapore Police Force: added as a confirmed breach, made public on 30 December. More than 200 people’s details were accessed through two e-services, after what the police said was a vendor’s misconfiguration ([The Straits Times via Yahoo News](https://sg.news.yahoo.com/personal-data-more-200-people-145808313.html), [MustShareNews](https://mustsharenews.com/police-data-breach/)). The confirmed total goes from 56 to 57.
+- SG-2026-067 NTUC Health: added as a confirmed incident. A visitor management system was accessed, and about 4,000 profiles may have been exposed ([Yahoo News Singapore](https://sg.news.yahoo.com/ntuc-health-hit-cybersecurity-incident-074201305.html)). The confirmed total goes from 57 to 58.
+- SG-2026-068 Thomson Medical: added as a confirmed incident. IT systems were accessed, and the data involved has not been disclosed ([The Straits Times via Yahoo News](https://sg.news.yahoo.com/thomson-medical-latest-suffer-cyberbreach-142855510.html), [TipRanks](https://www.tipranks.com/news/company-announcements/thomson-medical-investigates-unauthorised-access-to-it-systems)). The confirmed total goes from 58 to 59.
+- SG-2026-056 NHG Health: about 246,000 of the 1.1 million people affected also had Healthier SG information accessed. Added screening readings, vaccination information and health plans to the data involved. The summary now says clinical medical records were not accessed ([AsiaOne](https://www.asiaone.com/singapore/nhg-data-breach-healthier-sg)). The total affected is unchanged.
+- SG-2026-059 Maybank Singapore: cause changed from not disclosed to a flaw, after MAS and CSA said weaknesses in the bank’s authentication process were exploited ([The Straits Times via Yahoo News](https://sg.news.yahoo.com/maybank-cyberbreach-stemmed-weakness-bank-144823608.html)).
+
 ## 2026-12-30
 
 - SG-2026-065 Chainstack: added as a confirmed breach, made public on 3 November. A customer account database was accessed, and names, email addresses and password hashes may have been exposed. It was missed earlier and was found through a ransomware.live listing, then confirmed by [the company’s incident report](https://chainstack.com/security-incident-nov-2026/) and [The Block](https://www.theblock.co/news/ecosystems/2026-11-12-chainstack-security-breach-438509). The Singapore link is the company’s [registered office](https://chainstack.com/privacy/). The confirmed total goes from 55 to 56.

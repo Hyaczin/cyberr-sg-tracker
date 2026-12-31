@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "period": {
     "from": "2026-07-01"
   },
@@ -2931,13 +2931,13 @@
       "organisation": "NHG Health",
       "sector": "Healthcare",
       "category": "breach",
-      "summary": "A customer relationship system was accessed three times in August and September. It held administrative codes for chronic diseases. No evidence so far that data was extracted.",
+      "summary": "A customer relationship system was accessed three times in August and September. It held administrative codes for chronic diseases. About 246,000 of the people affected also had Healthier SG information accessed, including health screening readings. Clinical medical records were not accessed. As of 25 December, there was no evidence that data was extracted.",
       "dates": {
         "incident": null,
         "incident_end": null,
         "detected": "2026-12-22",
         "disclosed": "2026-12-24",
-        "updated": null
+        "updated": "2026-12-30"
       },
       "affected": {
         "count": 1100000,
@@ -2948,7 +2948,10 @@
         "Names",
         "NRIC/FIN",
         "Contact details",
-        "Health-related information"
+        "Health-related information",
+        "Health screening readings",
+        "Vaccination information",
+        "Health goals and activity plans"
       ],
       "supplier": "Unnamed survey service vendor",
       "supplier_incident_id": null,
@@ -2960,12 +2963,22 @@
           "type": "news",
           "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791",
           "checked": "2026-12-28"
+        },
+        {
+          "publisher": "AsiaOne",
+          "type": "news",
+          "url": "https://www.asiaone.com/singapore/nhg-data-breach-healthier-sg",
+          "checked": "2026-12-31"
         }
       ],
       "history": [
         {
           "date": "2026-12-24",
           "note": "First made public."
+        },
+        {
+          "date": "2026-12-30",
+          "note": "About 246,000 of those affected also had Healthier SG information accessed."
         }
       ],
       "location": {
@@ -3106,7 +3119,7 @@
         "incident_end": null,
         "detected": "2026-12-24",
         "disclosed": "2026-12-27",
-        "updated": null
+        "updated": "2026-12-30"
       },
       "affected": {
         "count": 1160,
@@ -3126,12 +3139,22 @@
           "type": "news",
           "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401",
           "checked": "2026-12-28"
+        },
+        {
+          "publisher": "The Straits Times (via Yahoo News)",
+          "type": "news",
+          "url": "https://sg.news.yahoo.com/maybank-cyberbreach-stemmed-weakness-bank-144823608.html",
+          "checked": "2026-12-31"
         }
       ],
       "history": [
         {
           "date": "2026-12-27",
           "note": "First made public."
+        },
+        {
+          "date": "2026-12-30",
+          "note": "MAS and CSA said weaknesses in the bank’s authentication process were exploited."
         }
       ],
       "location": {
@@ -3140,8 +3163,8 @@
         "lon": 103.85252,
         "approximate": false
       },
-      "cause": "not_disclosed",
-      "cause_note": null
+      "cause": "flaw",
+      "cause_note": "MAS and CSA said a weakness in the bank’s authentication process was exploited, and another allowed second-factor authentication to be bypassed."
     },
     {
       "id": "SG-2026-060",
@@ -3482,6 +3505,167 @@
       },
       "cause": "flaw",
       "cause_note": "A test tool was open to the internet with its default administrator login unchanged."
+    },
+    {
+      "id": "SG-2026-066",
+      "slug": "singapore-police-force-2026",
+      "organisation": "Singapore Police Force",
+      "sector": "Government",
+      "category": "breach",
+      "summary": "Two police e-services, the driver data enquiry system EDDIES and the suspicious transaction reporting platform SONAR, were accessed without authorisation. The exposed details include NRIC numbers, dates of birth and, for EDDIES, driving licence records.",
+      "dates": {
+        "incident": "2026-10-05",
+        "incident_end": "2026-12-26",
+        "detected": "2026-12-26",
+        "disclosed": "2026-12-30",
+        "updated": null
+      },
+      "affected": {
+        "count": 200,
+        "qualifier": "more than",
+        "unit": "people"
+      },
+      "data_types": [
+        "Names",
+        "NRIC/FIN",
+        "Dates of birth",
+        "Email addresses",
+        "Company addresses",
+        "Driving licence and driving records"
+      ],
+      "supplier": null,
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "The Straits Times (via Yahoo News)",
+          "type": "news",
+          "url": "https://sg.news.yahoo.com/personal-data-more-200-people-145808313.html",
+          "checked": "2026-12-31"
+        },
+        {
+          "publisher": "MustShareNews",
+          "type": "news",
+          "url": "https://mustsharenews.com/police-data-breach/",
+          "checked": "2026-12-31"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "note": "First made public."
+        }
+      ],
+      "location": {
+        "address": "New Phoenix Park, 28 Irrawaddy Road",
+        "lat": 1.32407,
+        "lon": 103.84503,
+        "approximate": false
+      },
+      "cause": "flaw",
+      "cause_note": "The police said the system vendor had misconfigured the two e-services."
+    },
+    {
+      "id": "SG-2026-067",
+      "slug": "ntuc-health-2026",
+      "organisation": "NTUC Health",
+      "sector": "Healthcare",
+      "category": "incident",
+      "summary": "A visitor management system used at six nursing homes was accessed without authorisation. About 4,000 profiles of clients, visitors and employees may have been exposed. The system holds no clinical, medical or financial records.",
+      "dates": {
+        "incident": null,
+        "incident_end": null,
+        "detected": "2026-12-18",
+        "disclosed": "2026-12-30",
+        "updated": null
+      },
+      "affected": {
+        "count": 4000,
+        "qualifier": "about",
+        "unit": "profiles"
+      },
+      "data_types": [
+        "Names",
+        "NRIC/FIN",
+        "Phone numbers",
+        "Dates of birth"
+      ],
+      "supplier": null,
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "Yahoo News Singapore",
+          "type": "news",
+          "url": "https://sg.news.yahoo.com/ntuc-health-hit-cybersecurity-incident-074201305.html",
+          "checked": "2026-12-31"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "note": "First made public."
+        }
+      ],
+      "location": {
+        "address": "AMK Hub, 53 Ang Mo Kio Avenue 3",
+        "lat": 1.36943,
+        "lon": 103.84833,
+        "approximate": false
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
+    },
+    {
+      "id": "SG-2026-068",
+      "slug": "thomson-medical-2026",
+      "organisation": "Thomson Medical",
+      "sector": "Healthcare",
+      "category": "incident",
+      "summary": "The group said its IT systems were accessed without authorisation and it is investigating. It has not said what data was involved. Hospital operations and patient care were unaffected.",
+      "dates": {
+        "incident": null,
+        "incident_end": null,
+        "detected": "2026-12-29",
+        "disclosed": "2026-12-30",
+        "updated": null
+      },
+      "affected": null,
+      "data_types": [],
+      "supplier": null,
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "The Straits Times (via Yahoo News)",
+          "type": "news",
+          "url": "https://sg.news.yahoo.com/thomson-medical-latest-suffer-cyberbreach-142855510.html",
+          "checked": "2026-12-31"
+        },
+        {
+          "publisher": "TipRanks",
+          "type": "news",
+          "url": "https://www.tipranks.com/news/company-announcements/thomson-medical-investigates-unauthorised-access-to-it-systems",
+          "checked": "2026-12-31"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "note": "First made public."
+        }
+      ],
+      "location": {
+        "address": "Thomson Medical Centre, 339 Thomson Road",
+        "lat": 1.32539,
+        "lon": 103.84154,
+        "approximate": false
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
     }
   ],
   "national_alerts": [
