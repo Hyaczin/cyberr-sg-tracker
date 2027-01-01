@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "period": {
     "from": "2026-07-01"
   },
@@ -2504,15 +2504,19 @@
       "organisation": "MyRepublic",
       "sector": "Telecommunications",
       "category": "breach",
-      "summary": "Customer support systems were attacked, exposing past and present customers’ details. Fewer than 20 people had uploaded documents leaked. The company’s first notice said broadband customers without mobile lines were not affected, but its FAQ says affected broadband customers were to be emailed on 28 December.",
+      "summary": "Customer support systems were attacked, exposing past and present customers’ details. Fewer than 20 people had uploaded documents leaked. MyRepublic first said broadband customers without mobile lines were not affected, but later said 18,450 of them were, including four whose NRIC numbers were exposed. It has not given a total.",
       "dates": {
         "incident": "2026-12-14",
         "incident_end": null,
         "detected": "2026-12-14",
         "disclosed": "2026-12-18",
-        "updated": "2026-12-30"
+        "updated": "2027-01-01"
       },
-      "affected": null,
+      "affected": {
+        "count": 18450,
+        "qualifier": "more than",
+        "unit": "customers"
+      },
       "data_types": [
         "Names",
         "NRIC/FIN",
@@ -2535,6 +2539,18 @@
           "type": "official",
           "url": "https://myrepublic.net/sg/data-breach-faq/",
           "checked": "2026-12-30"
+        },
+        {
+          "publisher": "Portal ERP",
+          "type": "news",
+          "url": "https://portalerp.com/sg/news/myrepublic-data-exposure-widens-to-more-than-18-000-customers-including-broadband-only-accounts",
+          "checked": "2027-01-01"
+        },
+        {
+          "publisher": "TMCnet",
+          "type": "news",
+          "url": "https://insight.tmcnet.com/insight/data-breach-hits-18450-myrepublic-broadband-only-customers-99a5c8",
+          "checked": "2027-01-01"
         }
       ],
       "history": [
@@ -2545,6 +2561,10 @@
         {
           "date": "2026-12-30",
           "note": "Added that MyRepublic’s FAQ says affected broadband customers were to be emailed on 28 December. It gives no number."
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Added that 18,450 broadband-only customers were also affected, as reported from MyRepublic’s replies to the media. No total was given."
         }
       ],
       "location": {
@@ -3403,13 +3423,13 @@
       "organisation": "Action for AIDS Singapore",
       "sector": "Social services",
       "category": "claim",
-      "summary": "The organisation said it received an anonymous email with a ransom demand, claiming data had possibly been taken from the registration system for its anonymous and mobile testing services. It said it was still investigating whether the claim is valid.",
+      "summary": "The organisation said it received an anonymous email with a ransom demand, claiming data had possibly been taken from the registration system for its anonymous and mobile testing services. It said it was still investigating whether the claim is valid. On 31 December it said the system records mobile numbers or email addresses for about 2,100 people, and that the number actually affected, if any, had not been established.",
       "dates": {
         "incident": null,
         "incident_end": null,
         "detected": null,
         "disclosed": "2026-12-29",
-        "updated": null
+        "updated": "2026-12-31"
       },
       "affected": null,
       "data_types": [],
@@ -3429,12 +3449,22 @@
           "type": "news",
           "url": "https://mothership.sg/2026/12/action-for-aids-ransom-demand-personal-data/",
           "checked": "2026-12-30"
+        },
+        {
+          "publisher": "Yahoo News Singapore",
+          "type": "news",
+          "url": "https://sg.news.yahoo.com/action-aids-singapore-data-breach-055921120.html",
+          "checked": "2027-01-01"
         }
       ],
       "history": [
         {
           "date": "2026-12-29",
           "note": "First made public."
+        },
+        {
+          "date": "2026-12-31",
+          "note": "The organisation said the system records contact details for about 2,100 people. It has not confirmed that any data was taken."
         }
       ],
       "location": {
@@ -3664,6 +3694,158 @@
         "lon": 103.84154,
         "approximate": false
       },
+      "cause": "not_disclosed",
+      "cause_note": null
+    },
+    {
+      "id": "SG-2026-069",
+      "slug": "cordlife-2026",
+      "organisation": "Cordlife",
+      "sector": "Healthcare",
+      "category": "incident",
+      "summary": "The cord blood bank said one of its business applications was accessed without authorisation, and it shut down and isolated it. It is still checking whether data was compromised. Its laboratory, finance functions and sample storage systems do not appear to be affected.",
+      "dates": {
+        "incident": null,
+        "incident_end": null,
+        "detected": null,
+        "disclosed": "2026-12-31",
+        "updated": null
+      },
+      "affected": null,
+      "data_types": [],
+      "supplier": null,
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "The Straits Times (via Yahoo News)",
+          "type": "news",
+          "url": "https://sg.news.yahoo.com/cordlife-hit-cyberbreach-data-offered-105238644.html",
+          "checked": "2027-01-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "note": "First made public."
+        }
+      ],
+      "location": {
+        "address": "A'Posh BizHub, 1 Yishun Industrial Street 1",
+        "lat": 1.43742,
+        "lon": 103.84225,
+        "approximate": false
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
+    },
+    {
+      "id": "SG-2026-070",
+      "slug": "mhc-medical-network-2026",
+      "organisation": "MHC Medical Network (insurers including Income and MSIG)",
+      "sector": "Healthcare",
+      "category": "incident",
+      "summary": "Administrative applications used to manage healthcare benefits at this claims administrator were accessed without authorisation. Members’ personal, bank, claim and medical details may have been affected, and the types vary between members. Income Insurance, MSIG Singapore and Prudential issued notices.",
+      "dates": {
+        "incident": null,
+        "incident_end": null,
+        "detected": "2026-12-24",
+        "disclosed": "2026-12-31",
+        "updated": null
+      },
+      "affected": null,
+      "data_types": [
+        "Names",
+        "NRIC/FIN",
+        "Email addresses",
+        "Phone numbers",
+        "Bank account details",
+        "Insurance details",
+        "Claim and payment details",
+        "Health-related information"
+      ],
+      "supplier": "MHC Medical Network",
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "The Straits Times (via Yahoo News)",
+          "type": "news",
+          "url": "https://sg.news.yahoo.com/income-insurance-says-external-vendor-110731292.html",
+          "checked": "2027-01-01"
+        },
+        {
+          "publisher": "Goody Feed",
+          "type": "news",
+          "url": "https://goodyfeed.com/income-insurance-msig-prudential-issue-data-breach-alerts-after-cyberattack-on-healthcare-service-provider/",
+          "checked": "2027-01-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "note": "First made public."
+        }
+      ],
+      "location": {
+        "address": "One Commonwealth, 1 Commonwealth Lane",
+        "lat": 1.30447,
+        "lon": 103.7968,
+        "approximate": false
+      },
+      "cause": "not_disclosed",
+      "cause_note": null
+    },
+    {
+      "id": "SG-2026-071",
+      "slug": "pick-network-2026",
+      "organisation": "Pick! Network",
+      "sector": "Logistics",
+      "category": "breach",
+      "summary": "The parcel locker operator said its system integration platform was accessed without authorisation. The records involved were 224 parcel transactions and 50 delivery driver records, holding mobile numbers and email addresses. It said no payment details were exposed.",
+      "dates": {
+        "incident": null,
+        "incident_end": null,
+        "detected": "2026-12-28",
+        "disclosed": "2026-12-31",
+        "updated": null
+      },
+      "affected": {
+        "count": 274,
+        "qualifier": "exact",
+        "unit": "records"
+      },
+      "data_types": [
+        "Phone numbers",
+        "Email addresses"
+      ],
+      "supplier": null,
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "The Straits Times (via Yahoo News)",
+          "type": "news",
+          "url": "https://sg.news.yahoo.com/pick-network-hit-cyberbreach-145341461.html",
+          "checked": "2027-01-01"
+        },
+        {
+          "publisher": "Goody Feed",
+          "type": "news",
+          "url": "https://goodyfeed.com/singapore-parcel-locker-operator-pick-network-hit-by-cyberattack-274-records-accessed-without-authorisation/",
+          "checked": "2027-01-01"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "note": "First made public."
+        }
+      ],
+      "location": null,
       "cause": "not_disclosed",
       "cause_note": null
     }

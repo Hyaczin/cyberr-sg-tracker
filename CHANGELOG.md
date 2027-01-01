@@ -2,6 +2,14 @@
 
 Every change to the incident data, newest first. Times are Singapore time.
 
+## 2027-01-01
+
+- SG-2026-069 Cordlife: added as a confirmed incident, made public on 31 December. A business application was accessed, and the company is still checking whether data was compromised ([The Straits Times via Yahoo News](https://sg.news.yahoo.com/cordlife-hit-cyberbreach-data-offered-105238644.html)).
+- SG-2026-070 MHC Medical Network: added as a confirmed incident, made public on 31 December. Administrative applications were accessed, and members’ details at insurers may have been affected. No number was given ([The Straits Times via Yahoo News](https://sg.news.yahoo.com/income-insurance-says-external-vendor-110731292.html), [Goody Feed](https://goodyfeed.com/income-insurance-msig-prudential-issue-data-breach-alerts-after-cyberattack-on-healthcare-service-provider/)).
+- SG-2026-071 Pick! Network: added as a confirmed breach of 274 records, made public on 31 December ([The Straits Times via Yahoo News](https://sg.news.yahoo.com/pick-network-hit-cyberbreach-145341461.html), [Goody Feed](https://goodyfeed.com/singapore-parcel-locker-operator-pick-network-hit-by-cyberattack-274-records-accessed-without-authorisation/)). No map location, because the office address could not be confirmed. With the two records above, the confirmed total goes from 59 to 62.
+- SG-2026-047 MyRepublic: number affected changed from unknown to more than 18,450 customers, and summary updated. The company told the media that 18,450 broadband-only customers were also affected ([Portal ERP](https://portalerp.com/sg/news/myrepublic-data-exposure-widens-to-more-than-18-000-customers-including-broadband-only-accounts), [TMCnet](https://insight.tmcnet.com/insight/data-breach-hits-18450-myrepublic-broadband-only-customers-99a5c8)).
+- SG-2026-064 Action for AIDS Singapore: added that contact details of about 2,100 people are recorded in the system involved, and that the number actually affected has not been established ([Yahoo News Singapore](https://sg.news.yahoo.com/action-aids-singapore-data-breach-055921120.html)). It stays an unconfirmed claim and is not counted.
+
 ## 2026-12-31
 
 - SG-2026-066 Singapore Police Force: added as a confirmed breach, made public on 30 December. More than 200 people’s details were accessed through two e-services, after what the police said was a vendor’s misconfiguration ([The Straits Times via Yahoo News](https://sg.news.yahoo.com/personal-data-more-200-people-145808313.html), [MustShareNews](https://mustsharenews.com/police-data-breach/)). The confirmed total goes from 56 to 57.
