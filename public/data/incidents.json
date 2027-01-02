@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "period": {
     "from": "2026-07-01"
   },
@@ -3846,6 +3846,149 @@
         }
       ],
       "location": null,
+      "cause": "not_disclosed",
+      "cause_note": null
+    },
+    {
+      "id": "SG-2026-072",
+      "slug": "ntuc-learninghub-2026",
+      "organisation": "NTUC LearningHub",
+      "sector": "Education",
+      "category": "incident",
+      "summary": "The training provider confirmed a cybersecurity incident at one of its third-party service providers and reported it to the privacy regulator. A notice circulating online said learners’ names and course details were affected. The provider said its own systems were not involved.",
+      "dates": {
+        "incident": null,
+        "incident_end": null,
+        "detected": null,
+        "disclosed": "2026-12-29",
+        "updated": null
+      },
+      "affected": null,
+      "data_types": [],
+      "supplier": "Unnamed service provider",
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "AsiaOne",
+          "type": "news",
+          "url": "https://www.asiaone.com/singapore/ntuc-learninghub-letter-learners-data-cybersecurity-incident",
+          "checked": "2027-01-02"
+        },
+        {
+          "publisher": "Stomp",
+          "type": "news",
+          "url": "https://www.stomp.sg/trending-now/ntuc-learninghub-confirms-cybersecurity-incident-involving-third-party-provider-learners-data-may-be",
+          "checked": "2027-01-02"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "note": "First made public."
+        }
+      ],
+      "location": null,
+      "cause": "not_disclosed",
+      "cause_note": null
+    },
+    {
+      "id": "SG-2026-073",
+      "slug": "toku-2026",
+      "organisation": "Toku",
+      "sector": "Technology",
+      "category": "incident",
+      "summary": "The company, listed in Singapore, filed an announcement headed “Cybersecurity Incident” with the Singapore Exchange on 31 December. Details of the systems and data involved are not recorded here.",
+      "dates": {
+        "incident": null,
+        "incident_end": null,
+        "detected": null,
+        "disclosed": "2026-12-31",
+        "updated": null
+      },
+      "affected": null,
+      "data_types": [],
+      "supplier": null,
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "Toku",
+          "type": "official",
+          "url": "https://investors.toku.co/",
+          "checked": "2027-01-02"
+        }
+      ],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "note": "First made public."
+        }
+      ],
+      "location": null,
+      "cause": "not_disclosed",
+      "cause_note": null
+    },
+    {
+      "id": "SG-2027-074",
+      "slug": "singapore-counselling-centre-2027",
+      "organisation": "Singapore Counselling Centre",
+      "sector": "Social services",
+      "category": "breach",
+      "summary": "Data was copied from Mindlistic, a third-party platform used for registration and appointment booking. For most of the affected clients it was limited to an email address, but for some it included counselling session records or readable passwords. The centre received a ransom demand and said it has not paid.",
+      "dates": {
+        "incident": "2026-12-28",
+        "incident_end": null,
+        "detected": "2026-12-29",
+        "disclosed": "2027-01-01",
+        "updated": null
+      },
+      "affected": {
+        "count": 8700,
+        "qualifier": "about",
+        "unit": "clients"
+      },
+      "data_types": [
+        "Email addresses",
+        "Names",
+        "Phone numbers",
+        "Dates of birth",
+        "Booking details",
+        "Health-related information",
+        "Passwords"
+      ],
+      "supplier": "Mindlistic",
+      "supplier_incident_id": null,
+      "needs_review": false,
+      "review_note": null,
+      "sources": [
+        {
+          "publisher": "Singapore Counselling Centre",
+          "type": "official",
+          "url": "https://scc.sg/e/statement-on-mindlistic-security-incident/",
+          "checked": "2027-01-02"
+        },
+        {
+          "publisher": "The Straits Times (via Yahoo News)",
+          "type": "news",
+          "url": "https://sg.news.yahoo.com/data-stolen-sold-dark-pore-083800123.html",
+          "checked": "2027-01-02"
+        }
+      ],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "note": "First made public."
+        }
+      ],
+      "location": {
+        "address": "51 Cuppage Road, #03-03",
+        "lat": 1.30286,
+        "lon": 103.84019,
+        "approximate": false
+      },
       "cause": "not_disclosed",
       "cause_note": null
     }

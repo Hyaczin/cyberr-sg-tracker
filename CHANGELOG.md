@@ -2,6 +2,12 @@
 
 Every change to the incident data, newest first. Times are Singapore time.
 
+## 2027-01-02
+
+- SG-2027-074 Singapore Counselling Centre: added as a confirmed breach affecting about 8,700 clients, made public on 1 January. Data was copied from Mindlistic, a third-party booking platform ([the centre’s statement](https://scc.sg/e/statement-on-mindlistic-security-incident/), [The Straits Times via Yahoo News](https://sg.news.yahoo.com/data-stolen-sold-dark-pore-083800123.html)).
+- SG-2026-072 NTUC LearningHub: added as a confirmed incident at a third-party service provider, made public on 29 December. It was missed earlier. No number was given ([AsiaOne](https://www.asiaone.com/singapore/ntuc-learninghub-letter-learners-data-cybersecurity-incident), [Stomp](https://www.stomp.sg/trending-now/ntuc-learninghub-confirms-cybersecurity-incident-involving-third-party-provider-learners-data-may-be)). No map location, because the office address could not be confirmed.
+- SG-2026-073 Toku: added as a confirmed incident, made public on 31 December. The company’s [investor page](https://investors.toku.co/) lists a Singapore Exchange announcement headed “Cybersecurity Incident”. The announcement itself could not be opened, so no data types or number are recorded. With the two records above, the confirmed total goes from 62 to 65.
+
 ## 2027-01-01
 
 - SG-2026-069 Cordlife: added as a confirmed incident, made public on 31 December. A business application was accessed, and the company is still checking whether data was compromised ([The Straits Times via Yahoo News](https://sg.news.yahoo.com/cordlife-hit-cyberbreach-data-offered-105238644.html)).
